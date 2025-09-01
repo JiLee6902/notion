@@ -1,0 +1,22 @@
+{
+  "payment": {
+    "title": "Payment",
+    "methods": {
+      "card": "Credit Card",
+      "vbank": "Virtual Account",
+      "trans": "Bank Transfer",
+      "phone": "Mobile Payment",
+      "cultureland": "Cultureland",
+      "kakaopay": "Kakao Pay",
+      "payco": "Payco",
+      "lpay": "L Pay",
+      "tosspay": "Toss Pay"
+    },
+    "status": {
+      "pending": "Pending",
+      "success": "Success",
+      "failed": "Failed",
+      "cancelled": "Cancelled"
+    }
+  }
+}

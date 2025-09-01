@@ -1,0 +1,17 @@
+{
+  "forgotPassword": {
+    "subject": "Reset Your Password - {{companyName}}",
+    "greeting": "Hello {{userName}},",
+    "message": "We received a request to reset your password for your {{companyName}} account. If you made this request, click the button below to set a new password:",
+    "buttonText": "Reset My Password",
+    "buttonUrl": "{{resetUrl}}",
+    "securityNote": "Security Note: This link will expire in {{expiresIn}} for your security.",
+    "ignoreText": "If you didn't request this password reset, you can safely ignore this email. Your password will not be changed.",
+    "footer": "Best regards,<br/><strong>{{companyName}} Team</strong>",
+    "automated": "This is an automated message. Please do not reply to this email."
+  },
+  "common": {
+    "companyName": "Hitek",
+    "supportEmail": "support@hitek.com"
+  }
+}

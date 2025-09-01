@@ -1,0 +1,269 @@
+services:
+  postgres:
+    image: postgres:13
+    container_name: postgres-db
+    ports:
+      - '5434:5432'
+    environment:
+      POSTGRES_DB: watch_db
+      POSTGRES_USER: watch_user
+      POSTGRES_PASSWORD: watch_password
+    healthcheck:
+      test: [ "CMD", "pg_isready", "-U", "watch_user" ]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - watch_network
+    deploy:
+      resources:
+        limits:
+          memory: 128M
+          cpus: '0.3'
+        reservations:
+          memory: 64M
+
+  redis:
+    image: redis:7.0
+    container_name: redis
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: [ "CMD", "redis-cli", "ping" ]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+    restart: unless-stopped
+    command: redis-server
+    networks:
+      - watch_network
+    volumes:
+      - redis_data:/data
+    deploy:
+      resources:
+        limits:
+          memory: 64M
+          cpus: '0.2'
+        reservations:
+          memory: 32M
+
+  zookeeper:
+    image: confluentinc/cp-zookeeper:7.3.2
+    container_name: zookeeper
+    ports:
+      - "2181:2181"
+    environment:
+      ZOOKEEPER_CLIENT_PORT: 2181
+      ZOOKEEPER_TICK_TIME: 2000
+    restart: unless-stopped
+    networks:
+      - watch_network
+    volumes:
+      - zookeeper_data:/var/lib/zookeeper/data
+      - zookeeper_log:/var/lib/zookeeper/log
+    healthcheck:
+      test: ["CMD", "nc", "-z", "localhost", "2181"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+    deploy:
+      resources:
+        limits:
+          memory: 256M
+          cpus: '0.4'
+        reservations:
+          memory: 256M
+
+  kafka:
+    image: confluentinc/cp-kafka:7.3.2
+    container_name: kafka
+    ports:
+      - "9092:9092"
+      - "29092:29092"
+    restart: unless-stopped
+    depends_on:
+      zookeeper:
+        condition: service_healthy
+    environment:
+      KAFKA_BROKER_ID: 1
+      KAFKA_ZOOKEEPER_CONNECT: zookeeper:2181
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092,PLAINTEXT_HOST://localhost:29092
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: PLAINTEXT:PLAINTEXT,PLAINTEXT_HOST:PLAINTEXT
+      KAFKA_INTER_BROKER_LISTENER_NAME: PLAINTEXT
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "true"
+      KAFKA_DEFAULT_REPLICATION_FACTOR: 1
+      KAFKA_MIN_INSYNC_REPLICAS: 1
+
+      # Group coordinator settings
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 3000
+      KAFKA_GROUP_MAX_SESSION_TIMEOUT_MS: 300000
+      KAFKA_GROUP_MIN_SESSION_TIMEOUT_MS: 6000
+
+      # JVM heap size configuration
+      KAFKA_HEAP_OPTS: "-Xmx512M -Xms512M"
+      # JVM performance tuning
+      KAFKA_JVM_PERFORMANCE_OPTS: "-XX:+UseG1GC -XX:MaxGCPauseMillis=20 -XX:InitiatingHeapOccupancyPercent=35"
+
+      # Reduce resource usage
+      KAFKA_NUM_NETWORK_THREADS: 3
+      KAFKA_NUM_IO_THREADS: 8
+      KAFKA_SOCKET_SEND_BUFFER_BYTES: 102400
+      KAFKA_SOCKET_RECEIVE_BUFFER_BYTES: 102400
+      KAFKA_SOCKET_REQUEST_MAX_BYTES: 104857600
+      KAFKA_LOG_RETENTION_HOURS: 24
+
+      # Leader election settings
+      KAFKA_LEADER_IMBALANCE_CHECK_INTERVAL_SECONDS: 300
+      KAFKA_LEADER_IMBALANCE_PER_BROKER_PERCENTAGE: 10
+
+      # Startup timing
+      KAFKA_ZOOKEEPER_SESSION_TIMEOUT_MS: 18000
+      KAFKA_ZOOKEEPER_CONNECTION_TIMEOUT_MS: 18000
+    deploy:
+      resources:
+        limits:
+          memory: 768M
+          cpus: '0.7'
+        reservations:
+          memory: 512M
+    networks:
+      - watch_network
+    volumes:
+      - kafka_data:/var/lib/kafka/data
+    healthcheck:
+      test: |
+        kafka-topics --bootstrap-server localhost:9092 --list && 
+        kafka-broker-api-versions --bootstrap-server localhost:9092
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+
+  client-api:
+    build:
+      context: .
+      dockerfile: Dockerfile-ClientAPI
+    container_name: client-api
+    ports:
+      - '3000:3000'
+    environment:
+      - NODE_ENV=development
+      - PROD_DB_HOST=postgres
+      - REDIS_HOST=redis
+      - KAFKA_BROKERS=kafka:9092
+    env_file:
+      - .env.local
+    depends_on:
+      - postgres
+      - redis
+      - kafka
+    volumes:
+      - client_api_data:/app/data
+    networks:
+      - watch_network
+    deploy:
+      resources:
+        limits:
+          memory: 128M
+          cpus: '0.3'
+        reservations:
+          memory: 64M
+
+  cms-api:
+    build:
+      context: .
+      dockerfile: Dockerfile-CmsAPI
+    container_name: cms-api
+    ports:
+      - '3001:3001'
+    environment:
+      - NODE_ENV=development
+      - PROD_DB_HOST=postgres
+      - REDIS_HOST=redis
+      - KAFKA_BROKERS=kafka:9092
+    env_file:
+      - .env.local
+    depends_on:
+      - postgres
+      - redis
+      - kafka
+    volumes:
+      - client_api_data:/app/data
+    networks:
+      - watch_network
+    deploy:
+      resources:
+        limits:
+          memory: 128M
+          cpus: '0.3'
+        reservations:
+          memory: 64M
+
+  payment-processor:
+    build:
+      context: .
+      dockerfile: Dockerfile-BackgroudWorker
+    container_name: payment-processor
+    environment:
+      - NODE_ENV=development
+      - PROD_DB_HOST=postgres
+      - REDIS_HOST=redis
+      - KAFKA_BROKERS=kafka:9092
+    env_file:
+      - .env.local
+    depends_on:
+      - postgres
+      - redis
+      - kafka
+    networks:
+      - watch_network
+    deploy:
+      resources:
+        limits:
+          memory: 96M
+          cpus: '0.2'
+        reservations:
+          memory: 48M
+
+  background-worker:
+    build:
+      context: .
+      dockerfile: Dockerfile-BackgroudWorker
+    container_name: background-worker
+    environment:
+      - NODE_ENV=development
+      - PROD_DB_HOST=postgres
+      - REDIS_HOST=redis
+      - KAFKA_BROKERS=kafka:9092
+    env_file:
+      - .env.local
+    depends_on:
+      - postgres
+      - redis
+      - kafka
+    networks:
+      - watch_network
+    deploy:
+      resources:
+        limits:
+          memory: 96M
+          cpus: '0.2'
+        reservations:
+          memory: 48M
+
+volumes:
+  postgres_data:
+  redis_data:
+  client_api_data:
+  cms_api_data:
+  zookeeper_data:
+  zookeeper_log:
+  kafka_data:
+
+networks:
+  watch_network:
+    driver: bridge
+#  docker network create watch_network

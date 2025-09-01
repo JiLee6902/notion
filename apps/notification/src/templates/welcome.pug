@@ -1,0 +1,29 @@
+doctype html
+html(lang="en")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1.0")
+    title Welcome
+    style.
+      body {
+        font-family: Arial, sans-serif;
+        background: #f9f9f9;
+        margin: 0;
+        padding: 20px;
+      }
+      .container {
+        max-width: 600px;
+        margin: auto;
+        background: #fff;
+        padding: 20px;
+        border: 1px solid #ddd;
+        text-align: center;
+      }
+  body
+    .container
+      h1 Welcome to hurumhorology!
+      p Hello #{givenName},
+      p We’re excited to have you on board.
+      p You can now start using our system right away.
+      p If you have any questions, feel free to contact us.
+      p(style="color:#999;font-size:12px;") © #{new Date().getFullYear()}

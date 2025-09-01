@@ -1,0 +1,14 @@
+export enum RepoSection {
+  ART = 'ART',
+  FUNCTION = 'FUNCTION',
+  MECHANIC = 'MECHANIC',
+  PERFORMANCE = 'PERFORMANCE',
+  TAXONOMY = 'TAXONOMY',
+  HISTORY = 'HISTORY',
+}
+
+export enum RepoSubSection {
+  DESIGN = 'DESIGN',
+  TECHNIQUES = 'TECHNIQUES',
+  ART_HISTORY = 'ART_HISTORY',
+}

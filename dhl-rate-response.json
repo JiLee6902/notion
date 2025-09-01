@@ -1,0 +1,2767 @@
+{
+"productName": "MEDICAL EXPRESS",
+"productCode": "Q",
+"localProductCode": "Q",
+"localProductCountryCode": "KR",
+"networkTypeCode": "TD",
+"isCustomerAgreement": true,
+"weight": {
+"volumetric": 36,
+"provided": 36,
+"unitOfMeasurement": "metric"
+},
+"totalPrice": [
+{
+"currencyType": "BILLC",
+"priceCurrency": "KRW",
+"price": 1776768
+},
+{
+"currencyType": "PULCL",
+"priceCurrency": "KRW",
+"price": 1776768
+},
+{
+"currencyType": "BASEC",
+"priceCurrency": "EUR",
+"price": 1114.03
+}
+],
+"totalPriceBreakdown": [
+{
+"currencyType": "BILLC",
+"priceCurrency": "KRW",
+"priceBreakdown": [
+{
+"typeCode": "SPRQT",
+"price": 1306800
+}
+]
+},
+{
+"currencyType": "PULCL",
+"priceCurrency": "KRW",
+"priceBreakdown": [
+{
+"typeCode": "SPRQT",
+"price": 1306800
+}
+]
+},
+{
+"currencyType": "BASEC",
+"priceCurrency": "EUR",
+"priceBreakdown": [
+{
+"typeCode": "SPRQT",
+"price": 819.36
+}
+]
+}
+],
+"detailedPriceBreakdown": [
+{
+"currencyType": "BILLC",
+"priceCurrency": "KRW",
+"breakdown": [
+{
+"name": "MEDICAL EXPRESS",
+"price": 1306800
+},
+{
+"name": "OVERSIZE PIECE",
+"serviceCode": "YB",
+"localServiceCode": "YB",
+"serviceTypeCode": "SCH",
+"price": 30000,
+"isCustomerAgreement": false,
+"isMarketedService": true,
+"priceBreakdown": []
+},
+{
+"name": "GOGREEN PLUS - CARBON REDUCED",
+"serviceCode": "FD",
+"localServiceCode": "FD",
+"serviceTypeCode": "SCH",
+"price": 25560,
+"isCustomerAgreement": true,
+"isMarketedService": false,
+"priceBreakdown": []
+},
+{
+"name": "FUEL SURCHARGE",
+"serviceCode": "FF",
+"localServiceCode": "FF",
+"serviceTypeCode": "SCH",
+"price": 414408,
+"isCustomerAgreement": false,
+"isMarketedService": false,
+"priceBreakdown": []
+},
+{
+"name": "REUSABLE SHIPPER BOX XS",
+"serviceCode": "1B",
+"localServiceCode": "1B",
+"typeCode": "SUSTAINABLE REUSABLE SHIPPER XS",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "REUSABLE SHIPPER BOX S",
+"serviceCode": "1C",
+"localServiceCode": "1C",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "REUSABLE SHIPPER BOX M",
+"serviceCode": "1D",
+"localServiceCode": "1D",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "REUSABLE SHIPPER BOX L",
+"serviceCode": "1E",
+"localServiceCode": "1E",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "REUSABLE SHIPPER BOX XL",
+"serviceCode": "1F",
+"localServiceCode": "1F",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "USED MEDICAL DEVICE BOX - EP250",
+"serviceCode": "1G",
+"localServiceCode": "1G",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "USED MEDICAL DEVICE BOX - EP270",
+"serviceCode": "1H",
+"localServiceCode": "1H",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "USED MEDICAL DEVICE BOX - 32633",
+"serviceCode": "1I",
+"localServiceCode": "1I",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "USED MEDICAL DEVICE BOX - 88995",
+"serviceCode": "1J",
+"localServiceCode": "1J",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "IMPORT BILLING ACCOUNT",
+"serviceCode": "30",
+"localServiceCode": "30",
+"serviceTypeCode": "TEC",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "SATURDAY PICKUP",
+"serviceCode": "AB",
+"localServiceCode": "AB",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "SMART SENSOR",
+"serviceCode": "CH",
+"localServiceCode": "CH",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "ONBOARD COURIER",
+"serviceCode": "CJ",
+"localServiceCode": "CJ",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "UNKNOWN SHIPPER",
+"serviceCode": "CT",
+"localServiceCode": "CT",
+"serviceTypeCode": "TEC",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "DUTY TAX PAID",
+"serviceCode": "DD",
+"localServiceCode": "DD",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "DUTIES & TAXES UNPAID",
+"serviceCode": "DS",
+"localServiceCode": "DS",
+"serviceTypeCode": "TEC",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "IMPORT BILLING",
+"serviceCode": "DT",
+"localServiceCode": "DT",
+"serviceTypeCode": "TEC",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "GOGREEN PLUS - CARBON REDUCED",
+"serviceCode": "FE",
+"localServiceCode": "FE",
+"serviceTypeCode": "SCH",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "GOGREEN PLUS - CARBON REDUCED",
+"serviceCode": "FT",
+"localServiceCode": "FT",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "SODIUM ION PI978",
+"serviceCode": "HA",
+"localServiceCode": "HA",
+"typeCode": "SODIUM BATTERIES IN EQUIPMENT",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "SODIUM ION PI977",
+"serviceCode": "HB",
+"localServiceCode": "HB",
+"typeCode": "SODIUM BATTERIES WITH EQUIPMENT",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "DRY ICE UN1845",
+"serviceCode": "HC",
+"localServiceCode": "HC",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "LITHIUM ION PI966 SECTION II",
+"serviceCode": "HD",
+"localServiceCode": "HD",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "FULL DANGEROUS GOODS",
+"serviceCode": "HE",
+"localServiceCode": "HE",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "EXCEPTED QUANTITIES",
+"serviceCode": "HH",
+"localServiceCode": "HH",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "LITHIUM METAL PI969 SECTION II",
+"serviceCode": "HM",
+"localServiceCode": "HM",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "ACTIVE DATA LOGGER",
+"serviceCode": "HT",
+"localServiceCode": "HT",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "NOT RESTRICTED DANGEROUS GOODS",
+"serviceCode": "HU",
+"localServiceCode": "HU",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "LITHIUM ION PI967 SECTION II",
+"serviceCode": "HV",
+"localServiceCode": "HV",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "LITHIUM METAL PI970 SECTION II",
+"serviceCode": "HW",
+"localServiceCode": "HW",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "BIOLOGICAL SUBSTANCE",
+"serviceCode": "HY",
+"localServiceCode": "HY",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "SHIPMENT VALUE PROTECTION",
+"serviceCode": "II",
+"localServiceCode": "II",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "COLD STORAGE",
+"serviceCode": "LG",
+"localServiceCode": "LG",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "HOLD FOR COLLECTION",
+"serviceCode": "LX",
+"localServiceCode": "LX",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "ADDRESS CORRECTION",
+"serviceCode": "MA",
+"localServiceCode": "MA",
+"serviceTypeCode": "SCH",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "DEMAND SURCHARGE",
+"serviceCode": "NX",
+"localServiceCode": "NX",
+"serviceTypeCode": "SCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "REMOTE AREA PICKUP",
+"serviceCode": "OB",
+"localServiceCode": "OB",
+"serviceTypeCode": "SCH",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "REMOTE AREA DELIVERY",
+"serviceCode": "OO",
+"localServiceCode": "OO",
+"serviceTypeCode": "SCH",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "SHIPMENT PREPARATION",
+"serviceCode": "PA",
+"localServiceCode": "PA",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "DATA ENTRY",
+"serviceCode": "PD",
+"localServiceCode": "PD",
+"serviceTypeCode": "SCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "AUTOMATED DIGITAL IMAGING",
+"serviceCode": "PJ",
+"localServiceCode": "PJ",
+"serviceTypeCode": "TEC",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "OPTICAL CHARACTER RECOGNITION",
+"serviceCode": "PL",
+"localServiceCode": "PL",
+"serviceTypeCode": "TEC",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "ADDITIONAL SHIPMENT DATA MERGE",
+"serviceCode": "PM",
+"localServiceCode": "PM",
+"serviceTypeCode": "TEC",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "NEUTRAL DESCRIPTION LABEL",
+"serviceCode": "PP",
+"localServiceCode": "PP",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "DATA STAGING 03",
+"serviceCode": "PT",
+"localServiceCode": "PT",
+"serviceTypeCode": "TEC",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "DATA STAGING 06",
+"serviceCode": "PU",
+"localServiceCode": "PU",
+"serviceTypeCode": "TEC",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "DATA STAGING 12",
+"serviceCode": "PV",
+"localServiceCode": "PV",
+"serviceTypeCode": "TEC",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "DATA STAGING 24",
+"serviceCode": "PW",
+"localServiceCode": "PW",
+"serviceTypeCode": "TEC",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "DEDICATED PICKUP",
+"serviceCode": "QA",
+"localServiceCode": "QA",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "DELIVERY SIGNATURE",
+"serviceCode": "SA",
+"localServiceCode": "SA",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "ADULT SIGNATURE",
+"serviceCode": "SD",
+"localServiceCode": "SD",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "DIRECT SIGNATURE",
+"serviceCode": "SF",
+"localServiceCode": "SF",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "DEDICATED DELIVERY",
+"serviceCode": "TA",
+"localServiceCode": "TA",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "SMALL SHIPPER BOX 15 - 25C",
+"serviceCode": "U4",
+"localServiceCode": "U4",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "MEDIUM SHIPPER BOX 15 - 25C",
+"serviceCode": "U5",
+"localServiceCode": "U5",
+"typeCode": "MEDIUM SHIPPER 15 - 25C",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "LARGE SHIPPER BOX 15 - 25C",
+"serviceCode": "U6",
+"localServiceCode": "U6",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "AMBIENT SHIPPER BOX S",
+"serviceCode": "U7",
+"localServiceCode": "U7",
+"typeCode": "AMBIENT SHIPPER S",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "AMBIENT SHIPPER BOX M",
+"serviceCode": "U8",
+"localServiceCode": "U8",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "AMBIENT SHIPPER BOX L",
+"serviceCode": "U9",
+"localServiceCode": "U9",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "AMBIENT VIALSAFE",
+"serviceCode": "UB",
+"localServiceCode": "UB",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "AMBIENT NON INSULATED",
+"serviceCode": "UC",
+"localServiceCode": "UC",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "AMBIENT INSULATED",
+"serviceCode": "UD",
+"localServiceCode": "UD",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "AMBIENT EXTREME",
+"serviceCode": "UE",
+"localServiceCode": "UE",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "CHILLED BOX S",
+"serviceCode": "UF",
+"localServiceCode": "UF",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "CHILLED BOX M",
+"serviceCode": "UG",
+"localServiceCode": "UG",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "CHILLED BOX L",
+"serviceCode": "UH",
+"localServiceCode": "UH",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "FROZEN NO ICE S",
+"serviceCode": "UI",
+"localServiceCode": "UI",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "FROZEN NO ICE M",
+"serviceCode": "UJ",
+"localServiceCode": "UJ",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "FROZEN NO ICE L",
+"serviceCode": "UK",
+"localServiceCode": "UK",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "FROZEN ICE STICKS S",
+"serviceCode": "UL",
+"localServiceCode": "UL",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "FROZEN ICE STICKS M",
+"serviceCode": "UM",
+"localServiceCode": "UM",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "FROZEN ICE STICKS L",
+"serviceCode": "UN",
+"localServiceCode": "UN",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "FROZEN ICE PLATES S",
+"serviceCode": "UO",
+"localServiceCode": "UO",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "FROZEN ICE PLATES M",
+"serviceCode": "UP",
+"localServiceCode": "UP",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "FROZEN ICE PLATES L",
+"serviceCode": "UQ",
+"localServiceCode": "UQ",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "CRYOGENIC CONTAINER XL",
+"serviceCode": "UV",
+"localServiceCode": "UV",
+"typeCode": "CRYOGENIC CONTAINER",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "CLEARANCE PROCESSING",
+"serviceCode": "W5",
+"localServiceCode": "W5",
+"serviceTypeCode": "SCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "SINGLE CLEARANCE",
+"serviceCode": "WA",
+"localServiceCode": "WA",
+"serviceTypeCode": "CDZ",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "NON-ROUTINE ENTRY",
+"serviceCode": "WB",
+"localServiceCode": "WB",
+"serviceTypeCode": "SCH",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "CLEARANCE AUTHORIZATION",
+"serviceCode": "WD",
+"localServiceCode": "WD",
+"serviceTypeCode": "CDZ",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "BROKER NOTIFICATION",
+"serviceCode": "WG",
+"localServiceCode": "WG",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "CUSTOMS PHYSICAL INTERVENTION",
+"serviceCode": "WH",
+"localServiceCode": "WH",
+"serviceTypeCode": "CDZ",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "OTHER GOVERNMENT AGENCY",
+"serviceCode": "WI",
+"localServiceCode": "WI",
+"serviceTypeCode": "CDZ",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "PERMITS & LICENSES",
+"serviceCode": "WJ",
+"localServiceCode": "WJ",
+"serviceTypeCode": "SCH",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "BONDED STORAGE",
+"serviceCode": "WK",
+"localServiceCode": "WK",
+"serviceTypeCode": "SCH",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "TEMPORARY IMPORT/EXPORT",
+"serviceCode": "WM",
+"localServiceCode": "WM",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "RELEASE TO BROKER",
+"serviceCode": "WN",
+"localServiceCode": "WN",
+"serviceTypeCode": "CDZ",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "EXPORT DECLARATION",
+"serviceCode": "WO",
+"localServiceCode": "WO",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "IMPORT EXPORT TAXES",
+"serviceCode": "XB",
+"localServiceCode": "XB",
+"serviceTypeCode": "FIS",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "REGULATORY CHARGES",
+"serviceCode": "XK",
+"localServiceCode": "XK",
+"serviceTypeCode": "FIS",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "VAT ON NON-REVENUE ITEM",
+"serviceCode": "XL",
+"localServiceCode": "XL",
+"serviceTypeCode": "FIS",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "IMPORT EXPORT DUTIES",
+"serviceCode": "XX",
+"localServiceCode": "XX",
+"serviceTypeCode": "FIS",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "NON STACKABLE PALLET",
+"serviceCode": "YC",
+"localServiceCode": "YC",
+"serviceTypeCode": "SCH",
+"isCustomerAgreement": false,
+"isMarketedService": false
+}
+]
+},
+{
+"currencyType": "PULCL",
+"priceCurrency": "KRW",
+"breakdown": [
+{
+"name": "MEDICAL EXPRESS",
+"price": 1306800
+},
+{
+"name": "OVERSIZE PIECE",
+"serviceCode": "YB",
+"localServiceCode": "YB",
+"serviceTypeCode": "SCH",
+"price": 30000,
+"isCustomerAgreement": false,
+"isMarketedService": true,
+"priceBreakdown": []
+},
+{
+"name": "GOGREEN PLUS - CARBON REDUCED",
+"serviceCode": "FD",
+"localServiceCode": "FD",
+"serviceTypeCode": "SCH",
+"price": 25560,
+"isCustomerAgreement": true,
+"isMarketedService": false,
+"priceBreakdown": []
+},
+{
+"name": "FUEL SURCHARGE",
+"serviceCode": "FF",
+"localServiceCode": "FF",
+"serviceTypeCode": "SCH",
+"price": 414408,
+"isCustomerAgreement": false,
+"isMarketedService": false,
+"priceBreakdown": []
+},
+{
+"name": "REUSABLE SHIPPER BOX XS",
+"serviceCode": "1B",
+"localServiceCode": "1B",
+"typeCode": "SUSTAINABLE REUSABLE SHIPPER XS",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "REUSABLE SHIPPER BOX S",
+"serviceCode": "1C",
+"localServiceCode": "1C",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "REUSABLE SHIPPER BOX M",
+"serviceCode": "1D",
+"localServiceCode": "1D",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "REUSABLE SHIPPER BOX L",
+"serviceCode": "1E",
+"localServiceCode": "1E",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "REUSABLE SHIPPER BOX XL",
+"serviceCode": "1F",
+"localServiceCode": "1F",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "USED MEDICAL DEVICE BOX - EP250",
+"serviceCode": "1G",
+"localServiceCode": "1G",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "USED MEDICAL DEVICE BOX - EP270",
+"serviceCode": "1H",
+"localServiceCode": "1H",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "USED MEDICAL DEVICE BOX - 32633",
+"serviceCode": "1I",
+"localServiceCode": "1I",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "USED MEDICAL DEVICE BOX - 88995",
+"serviceCode": "1J",
+"localServiceCode": "1J",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "IMPORT BILLING ACCOUNT",
+"serviceCode": "30",
+"localServiceCode": "30",
+"serviceTypeCode": "TEC",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "SATURDAY PICKUP",
+"serviceCode": "AB",
+"localServiceCode": "AB",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "SMART SENSOR",
+"serviceCode": "CH",
+"localServiceCode": "CH",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "ONBOARD COURIER",
+"serviceCode": "CJ",
+"localServiceCode": "CJ",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "UNKNOWN SHIPPER",
+"serviceCode": "CT",
+"localServiceCode": "CT",
+"serviceTypeCode": "TEC",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "DUTY TAX PAID",
+"serviceCode": "DD",
+"localServiceCode": "DD",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "DUTIES & TAXES UNPAID",
+"serviceCode": "DS",
+"localServiceCode": "DS",
+"serviceTypeCode": "TEC",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "IMPORT BILLING",
+"serviceCode": "DT",
+"localServiceCode": "DT",
+"serviceTypeCode": "TEC",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "GOGREEN PLUS - CARBON REDUCED",
+"serviceCode": "FE",
+"localServiceCode": "FE",
+"serviceTypeCode": "SCH",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "GOGREEN PLUS - CARBON REDUCED",
+"serviceCode": "FT",
+"localServiceCode": "FT",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "SODIUM ION PI978",
+"serviceCode": "HA",
+"localServiceCode": "HA",
+"typeCode": "SODIUM BATTERIES IN EQUIPMENT",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "SODIUM ION PI977",
+"serviceCode": "HB",
+"localServiceCode": "HB",
+"typeCode": "SODIUM BATTERIES WITH EQUIPMENT",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "DRY ICE UN1845",
+"serviceCode": "HC",
+"localServiceCode": "HC",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "LITHIUM ION PI966 SECTION II",
+"serviceCode": "HD",
+"localServiceCode": "HD",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "FULL DANGEROUS GOODS",
+"serviceCode": "HE",
+"localServiceCode": "HE",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "EXCEPTED QUANTITIES",
+"serviceCode": "HH",
+"localServiceCode": "HH",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "LITHIUM METAL PI969 SECTION II",
+"serviceCode": "HM",
+"localServiceCode": "HM",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "ACTIVE DATA LOGGER",
+"serviceCode": "HT",
+"localServiceCode": "HT",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "NOT RESTRICTED DANGEROUS GOODS",
+"serviceCode": "HU",
+"localServiceCode": "HU",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "LITHIUM ION PI967 SECTION II",
+"serviceCode": "HV",
+"localServiceCode": "HV",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "LITHIUM METAL PI970 SECTION II",
+"serviceCode": "HW",
+"localServiceCode": "HW",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "BIOLOGICAL SUBSTANCE",
+"serviceCode": "HY",
+"localServiceCode": "HY",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "SHIPMENT VALUE PROTECTION",
+"serviceCode": "II",
+"localServiceCode": "II",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "COLD STORAGE",
+"serviceCode": "LG",
+"localServiceCode": "LG",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "HOLD FOR COLLECTION",
+"serviceCode": "LX",
+"localServiceCode": "LX",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "ADDRESS CORRECTION",
+"serviceCode": "MA",
+"localServiceCode": "MA",
+"serviceTypeCode": "SCH",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "DEMAND SURCHARGE",
+"serviceCode": "NX",
+"localServiceCode": "NX",
+"serviceTypeCode": "SCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "REMOTE AREA PICKUP",
+"serviceCode": "OB",
+"localServiceCode": "OB",
+"serviceTypeCode": "SCH",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "REMOTE AREA DELIVERY",
+"serviceCode": "OO",
+"localServiceCode": "OO",
+"serviceTypeCode": "SCH",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "SHIPMENT PREPARATION",
+"serviceCode": "PA",
+"localServiceCode": "PA",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "DATA ENTRY",
+"serviceCode": "PD",
+"localServiceCode": "PD",
+"serviceTypeCode": "SCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "AUTOMATED DIGITAL IMAGING",
+"serviceCode": "PJ",
+"localServiceCode": "PJ",
+"serviceTypeCode": "TEC",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "OPTICAL CHARACTER RECOGNITION",
+"serviceCode": "PL",
+"localServiceCode": "PL",
+"serviceTypeCode": "TEC",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "ADDITIONAL SHIPMENT DATA MERGE",
+"serviceCode": "PM",
+"localServiceCode": "PM",
+"serviceTypeCode": "TEC",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "NEUTRAL DESCRIPTION LABEL",
+"serviceCode": "PP",
+"localServiceCode": "PP",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "DATA STAGING 03",
+"serviceCode": "PT",
+"localServiceCode": "PT",
+"serviceTypeCode": "TEC",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "DATA STAGING 06",
+"serviceCode": "PU",
+"localServiceCode": "PU",
+"serviceTypeCode": "TEC",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "DATA STAGING 12",
+"serviceCode": "PV",
+"localServiceCode": "PV",
+"serviceTypeCode": "TEC",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "DATA STAGING 24",
+"serviceCode": "PW",
+"localServiceCode": "PW",
+"serviceTypeCode": "TEC",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "DEDICATED PICKUP",
+"serviceCode": "QA",
+"localServiceCode": "QA",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "DELIVERY SIGNATURE",
+"serviceCode": "SA",
+"localServiceCode": "SA",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "ADULT SIGNATURE",
+"serviceCode": "SD",
+"localServiceCode": "SD",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "DIRECT SIGNATURE",
+"serviceCode": "SF",
+"localServiceCode": "SF",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "DEDICATED DELIVERY",
+"serviceCode": "TA",
+"localServiceCode": "TA",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "SMALL SHIPPER BOX 15 - 25C",
+"serviceCode": "U4",
+"localServiceCode": "U4",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "MEDIUM SHIPPER BOX 15 - 25C",
+"serviceCode": "U5",
+"localServiceCode": "U5",
+"typeCode": "MEDIUM SHIPPER 15 - 25C",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "LARGE SHIPPER BOX 15 - 25C",
+"serviceCode": "U6",
+"localServiceCode": "U6",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "AMBIENT SHIPPER BOX S",
+"serviceCode": "U7",
+"localServiceCode": "U7",
+"typeCode": "AMBIENT SHIPPER S",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "AMBIENT SHIPPER BOX M",
+"serviceCode": "U8",
+"localServiceCode": "U8",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "AMBIENT SHIPPER BOX L",
+"serviceCode": "U9",
+"localServiceCode": "U9",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "AMBIENT VIALSAFE",
+"serviceCode": "UB",
+"localServiceCode": "UB",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "AMBIENT NON INSULATED",
+"serviceCode": "UC",
+"localServiceCode": "UC",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "AMBIENT INSULATED",
+"serviceCode": "UD",
+"localServiceCode": "UD",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "AMBIENT EXTREME",
+"serviceCode": "UE",
+"localServiceCode": "UE",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "CHILLED BOX S",
+"serviceCode": "UF",
+"localServiceCode": "UF",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "CHILLED BOX M",
+"serviceCode": "UG",
+"localServiceCode": "UG",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "CHILLED BOX L",
+"serviceCode": "UH",
+"localServiceCode": "UH",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "FROZEN NO ICE S",
+"serviceCode": "UI",
+"localServiceCode": "UI",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "FROZEN NO ICE M",
+"serviceCode": "UJ",
+"localServiceCode": "UJ",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "FROZEN NO ICE L",
+"serviceCode": "UK",
+"localServiceCode": "UK",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "FROZEN ICE STICKS S",
+"serviceCode": "UL",
+"localServiceCode": "UL",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "FROZEN ICE STICKS M",
+"serviceCode": "UM",
+"localServiceCode": "UM",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "FROZEN ICE STICKS L",
+"serviceCode": "UN",
+"localServiceCode": "UN",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "FROZEN ICE PLATES S",
+"serviceCode": "UO",
+"localServiceCode": "UO",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "FROZEN ICE PLATES M",
+"serviceCode": "UP",
+"localServiceCode": "UP",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "FROZEN ICE PLATES L",
+"serviceCode": "UQ",
+"localServiceCode": "UQ",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "CRYOGENIC CONTAINER XL",
+"serviceCode": "UV",
+"localServiceCode": "UV",
+"typeCode": "CRYOGENIC CONTAINER",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "CLEARANCE PROCESSING",
+"serviceCode": "W5",
+"localServiceCode": "W5",
+"serviceTypeCode": "SCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "SINGLE CLEARANCE",
+"serviceCode": "WA",
+"localServiceCode": "WA",
+"serviceTypeCode": "CDZ",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "NON-ROUTINE ENTRY",
+"serviceCode": "WB",
+"localServiceCode": "WB",
+"serviceTypeCode": "SCH",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "CLEARANCE AUTHORIZATION",
+"serviceCode": "WD",
+"localServiceCode": "WD",
+"serviceTypeCode": "CDZ",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "BROKER NOTIFICATION",
+"serviceCode": "WG",
+"localServiceCode": "WG",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "CUSTOMS PHYSICAL INTERVENTION",
+"serviceCode": "WH",
+"localServiceCode": "WH",
+"serviceTypeCode": "CDZ",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "OTHER GOVERNMENT AGENCY",
+"serviceCode": "WI",
+"localServiceCode": "WI",
+"serviceTypeCode": "CDZ",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "PERMITS & LICENSES",
+"serviceCode": "WJ",
+"localServiceCode": "WJ",
+"serviceTypeCode": "SCH",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "BONDED STORAGE",
+"serviceCode": "WK",
+"localServiceCode": "WK",
+"serviceTypeCode": "SCH",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "TEMPORARY IMPORT/EXPORT",
+"serviceCode": "WM",
+"localServiceCode": "WM",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "RELEASE TO BROKER",
+"serviceCode": "WN",
+"localServiceCode": "WN",
+"serviceTypeCode": "CDZ",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "EXPORT DECLARATION",
+"serviceCode": "WO",
+"localServiceCode": "WO",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "IMPORT EXPORT TAXES",
+"serviceCode": "XB",
+"localServiceCode": "XB",
+"serviceTypeCode": "FIS",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "REGULATORY CHARGES",
+"serviceCode": "XK",
+"localServiceCode": "XK",
+"serviceTypeCode": "FIS",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "VAT ON NON-REVENUE ITEM",
+"serviceCode": "XL",
+"localServiceCode": "XL",
+"serviceTypeCode": "FIS",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "IMPORT EXPORT DUTIES",
+"serviceCode": "XX",
+"localServiceCode": "XX",
+"serviceTypeCode": "FIS",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "NON STACKABLE PALLET",
+"serviceCode": "YC",
+"localServiceCode": "YC",
+"serviceTypeCode": "SCH",
+"isCustomerAgreement": false,
+"isMarketedService": false
+}
+]
+},
+{
+"currencyType": "BASEC",
+"priceCurrency": "EUR",
+"breakdown": [
+{
+"name": "MEDICAL EXPRESS",
+"price": 819.36
+},
+{
+"name": "OVERSIZE PIECE",
+"serviceCode": "YB",
+"localServiceCode": "YB",
+"serviceTypeCode": "SCH",
+"price": 18.81,
+"isCustomerAgreement": false,
+"isMarketedService": true,
+"priceBreakdown": []
+},
+{
+"name": "GOGREEN PLUS - CARBON REDUCED",
+"serviceCode": "FD",
+"localServiceCode": "FD",
+"serviceTypeCode": "SCH",
+"price": 16.03,
+"isCustomerAgreement": true,
+"isMarketedService": false,
+"priceBreakdown": []
+},
+{
+"name": "FUEL SURCHARGE",
+"serviceCode": "FF",
+"localServiceCode": "FF",
+"serviceTypeCode": "SCH",
+"price": 259.83,
+"isCustomerAgreement": false,
+"isMarketedService": false,
+"priceBreakdown": []
+},
+{
+"name": "REUSABLE SHIPPER BOX XS",
+"serviceCode": "1B",
+"localServiceCode": "1B",
+"typeCode": "SUSTAINABLE REUSABLE SHIPPER XS",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "REUSABLE SHIPPER BOX S",
+"serviceCode": "1C",
+"localServiceCode": "1C",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "REUSABLE SHIPPER BOX M",
+"serviceCode": "1D",
+"localServiceCode": "1D",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "REUSABLE SHIPPER BOX L",
+"serviceCode": "1E",
+"localServiceCode": "1E",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "REUSABLE SHIPPER BOX XL",
+"serviceCode": "1F",
+"localServiceCode": "1F",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "USED MEDICAL DEVICE BOX - EP250",
+"serviceCode": "1G",
+"localServiceCode": "1G",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "USED MEDICAL DEVICE BOX - EP270",
+"serviceCode": "1H",
+"localServiceCode": "1H",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "USED MEDICAL DEVICE BOX - 32633",
+"serviceCode": "1I",
+"localServiceCode": "1I",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "USED MEDICAL DEVICE BOX - 88995",
+"serviceCode": "1J",
+"localServiceCode": "1J",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "IMPORT BILLING ACCOUNT",
+"serviceCode": "30",
+"localServiceCode": "30",
+"serviceTypeCode": "TEC",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "SATURDAY PICKUP",
+"serviceCode": "AB",
+"localServiceCode": "AB",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "SMART SENSOR",
+"serviceCode": "CH",
+"localServiceCode": "CH",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "ONBOARD COURIER",
+"serviceCode": "CJ",
+"localServiceCode": "CJ",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "UNKNOWN SHIPPER",
+"serviceCode": "CT",
+"localServiceCode": "CT",
+"serviceTypeCode": "TEC",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "DUTY TAX PAID",
+"serviceCode": "DD",
+"localServiceCode": "DD",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "DUTIES & TAXES UNPAID",
+"serviceCode": "DS",
+"localServiceCode": "DS",
+"serviceTypeCode": "TEC",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "IMPORT BILLING",
+"serviceCode": "DT",
+"localServiceCode": "DT",
+"serviceTypeCode": "TEC",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "GOGREEN PLUS - CARBON REDUCED",
+"serviceCode": "FE",
+"localServiceCode": "FE",
+"serviceTypeCode": "SCH",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "GOGREEN PLUS - CARBON REDUCED",
+"serviceCode": "FT",
+"localServiceCode": "FT",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "SODIUM ION PI978",
+"serviceCode": "HA",
+"localServiceCode": "HA",
+"typeCode": "SODIUM BATTERIES IN EQUIPMENT",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "SODIUM ION PI977",
+"serviceCode": "HB",
+"localServiceCode": "HB",
+"typeCode": "SODIUM BATTERIES WITH EQUIPMENT",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "DRY ICE UN1845",
+"serviceCode": "HC",
+"localServiceCode": "HC",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "LITHIUM ION PI966 SECTION II",
+"serviceCode": "HD",
+"localServiceCode": "HD",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "FULL DANGEROUS GOODS",
+"serviceCode": "HE",
+"localServiceCode": "HE",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "EXCEPTED QUANTITIES",
+"serviceCode": "HH",
+"localServiceCode": "HH",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "LITHIUM METAL PI969 SECTION II",
+"serviceCode": "HM",
+"localServiceCode": "HM",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "ACTIVE DATA LOGGER",
+"serviceCode": "HT",
+"localServiceCode": "HT",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "NOT RESTRICTED DANGEROUS GOODS",
+"serviceCode": "HU",
+"localServiceCode": "HU",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "LITHIUM ION PI967 SECTION II",
+"serviceCode": "HV",
+"localServiceCode": "HV",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "LITHIUM METAL PI970 SECTION II",
+"serviceCode": "HW",
+"localServiceCode": "HW",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "BIOLOGICAL SUBSTANCE",
+"serviceCode": "HY",
+"localServiceCode": "HY",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "SHIPMENT VALUE PROTECTION",
+"serviceCode": "II",
+"localServiceCode": "II",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "COLD STORAGE",
+"serviceCode": "LG",
+"localServiceCode": "LG",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "HOLD FOR COLLECTION",
+"serviceCode": "LX",
+"localServiceCode": "LX",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "ADDRESS CORRECTION",
+"serviceCode": "MA",
+"localServiceCode": "MA",
+"serviceTypeCode": "SCH",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "DEMAND SURCHARGE",
+"serviceCode": "NX",
+"localServiceCode": "NX",
+"serviceTypeCode": "SCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "REMOTE AREA PICKUP",
+"serviceCode": "OB",
+"localServiceCode": "OB",
+"serviceTypeCode": "SCH",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "REMOTE AREA DELIVERY",
+"serviceCode": "OO",
+"localServiceCode": "OO",
+"serviceTypeCode": "SCH",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "SHIPMENT PREPARATION",
+"serviceCode": "PA",
+"localServiceCode": "PA",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "DATA ENTRY",
+"serviceCode": "PD",
+"localServiceCode": "PD",
+"serviceTypeCode": "SCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "AUTOMATED DIGITAL IMAGING",
+"serviceCode": "PJ",
+"localServiceCode": "PJ",
+"serviceTypeCode": "TEC",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "OPTICAL CHARACTER RECOGNITION",
+"serviceCode": "PL",
+"localServiceCode": "PL",
+"serviceTypeCode": "TEC",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "ADDITIONAL SHIPMENT DATA MERGE",
+"serviceCode": "PM",
+"localServiceCode": "PM",
+"serviceTypeCode": "TEC",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "NEUTRAL DESCRIPTION LABEL",
+"serviceCode": "PP",
+"localServiceCode": "PP",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "DATA STAGING 03",
+"serviceCode": "PT",
+"localServiceCode": "PT",
+"serviceTypeCode": "TEC",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "DATA STAGING 06",
+"serviceCode": "PU",
+"localServiceCode": "PU",
+"serviceTypeCode": "TEC",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "DATA STAGING 12",
+"serviceCode": "PV",
+"localServiceCode": "PV",
+"serviceTypeCode": "TEC",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "DATA STAGING 24",
+"serviceCode": "PW",
+"localServiceCode": "PW",
+"serviceTypeCode": "TEC",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "DEDICATED PICKUP",
+"serviceCode": "QA",
+"localServiceCode": "QA",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "DELIVERY SIGNATURE",
+"serviceCode": "SA",
+"localServiceCode": "SA",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "ADULT SIGNATURE",
+"serviceCode": "SD",
+"localServiceCode": "SD",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "DIRECT SIGNATURE",
+"serviceCode": "SF",
+"localServiceCode": "SF",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "DEDICATED DELIVERY",
+"serviceCode": "TA",
+"localServiceCode": "TA",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "SMALL SHIPPER BOX 15 - 25C",
+"serviceCode": "U4",
+"localServiceCode": "U4",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "MEDIUM SHIPPER BOX 15 - 25C",
+"serviceCode": "U5",
+"localServiceCode": "U5",
+"typeCode": "MEDIUM SHIPPER 15 - 25C",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "LARGE SHIPPER BOX 15 - 25C",
+"serviceCode": "U6",
+"localServiceCode": "U6",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "AMBIENT SHIPPER BOX S",
+"serviceCode": "U7",
+"localServiceCode": "U7",
+"typeCode": "AMBIENT SHIPPER S",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "AMBIENT SHIPPER BOX M",
+"serviceCode": "U8",
+"localServiceCode": "U8",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "AMBIENT SHIPPER BOX L",
+"serviceCode": "U9",
+"localServiceCode": "U9",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "AMBIENT VIALSAFE",
+"serviceCode": "UB",
+"localServiceCode": "UB",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "AMBIENT NON INSULATED",
+"serviceCode": "UC",
+"localServiceCode": "UC",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "AMBIENT INSULATED",
+"serviceCode": "UD",
+"localServiceCode": "UD",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "AMBIENT EXTREME",
+"serviceCode": "UE",
+"localServiceCode": "UE",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "CHILLED BOX S",
+"serviceCode": "UF",
+"localServiceCode": "UF",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "CHILLED BOX M",
+"serviceCode": "UG",
+"localServiceCode": "UG",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "CHILLED BOX L",
+"serviceCode": "UH",
+"localServiceCode": "UH",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "FROZEN NO ICE S",
+"serviceCode": "UI",
+"localServiceCode": "UI",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "FROZEN NO ICE M",
+"serviceCode": "UJ",
+"localServiceCode": "UJ",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "FROZEN NO ICE L",
+"serviceCode": "UK",
+"localServiceCode": "UK",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "FROZEN ICE STICKS S",
+"serviceCode": "UL",
+"localServiceCode": "UL",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "FROZEN ICE STICKS M",
+"serviceCode": "UM",
+"localServiceCode": "UM",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "FROZEN ICE STICKS L",
+"serviceCode": "UN",
+"localServiceCode": "UN",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "FROZEN ICE PLATES S",
+"serviceCode": "UO",
+"localServiceCode": "UO",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "FROZEN ICE PLATES M",
+"serviceCode": "UP",
+"localServiceCode": "UP",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "FROZEN ICE PLATES L",
+"serviceCode": "UQ",
+"localServiceCode": "UQ",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "CRYOGENIC CONTAINER XL",
+"serviceCode": "UV",
+"localServiceCode": "UV",
+"typeCode": "CRYOGENIC CONTAINER",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "CLEARANCE PROCESSING",
+"serviceCode": "W5",
+"localServiceCode": "W5",
+"serviceTypeCode": "SCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "SINGLE CLEARANCE",
+"serviceCode": "WA",
+"localServiceCode": "WA",
+"serviceTypeCode": "CDZ",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "NON-ROUTINE ENTRY",
+"serviceCode": "WB",
+"localServiceCode": "WB",
+"serviceTypeCode": "SCH",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "CLEARANCE AUTHORIZATION",
+"serviceCode": "WD",
+"localServiceCode": "WD",
+"serviceTypeCode": "CDZ",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "BROKER NOTIFICATION",
+"serviceCode": "WG",
+"localServiceCode": "WG",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "CUSTOMS PHYSICAL INTERVENTION",
+"serviceCode": "WH",
+"localServiceCode": "WH",
+"serviceTypeCode": "CDZ",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "OTHER GOVERNMENT AGENCY",
+"serviceCode": "WI",
+"localServiceCode": "WI",
+"serviceTypeCode": "CDZ",
+"isCustomerAgreement": true,
+"isMarketedService": true
+},
+{
+"name": "PERMITS & LICENSES",
+"serviceCode": "WJ",
+"localServiceCode": "WJ",
+"serviceTypeCode": "SCH",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "BONDED STORAGE",
+"serviceCode": "WK",
+"localServiceCode": "WK",
+"serviceTypeCode": "SCH",
+"isCustomerAgreement": true,
+"isMarketedService": false
+},
+{
+"name": "TEMPORARY IMPORT/EXPORT",
+"serviceCode": "WM",
+"localServiceCode": "WM",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "RELEASE TO BROKER",
+"serviceCode": "WN",
+"localServiceCode": "WN",
+"serviceTypeCode": "CDZ",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "EXPORT DECLARATION",
+"serviceCode": "WO",
+"localServiceCode": "WO",
+"serviceTypeCode": "XCH",
+"isCustomerAgreement": false,
+"isMarketedService": true
+},
+{
+"name": "IMPORT EXPORT TAXES",
+"serviceCode": "XB",
+"localServiceCode": "XB",
+"serviceTypeCode": "FIS",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "REGULATORY CHARGES",
+"serviceCode": "XK",
+"localServiceCode": "XK",
+"serviceTypeCode": "FIS",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "VAT ON NON-REVENUE ITEM",
+"serviceCode": "XL",
+"localServiceCode": "XL",
+"serviceTypeCode": "FIS",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "IMPORT EXPORT DUTIES",
+"serviceCode": "XX",
+"localServiceCode": "XX",
+"serviceTypeCode": "FIS",
+"isCustomerAgreement": false,
+"isMarketedService": false
+},
+{
+"name": "NON STACKABLE PALLET",
+"serviceCode": "YC",
+"localServiceCode": "YC",
+"serviceTypeCode": "SCH",
+"isCustomerAgreement": false,
+"isMarketedService": false
+}
+]
+}
+],
+"serviceCodeMutuallyExclusiveGroups": [
+{
+"serviceCodeRuleName": "AutomatedDigitalImaging",
+"serviceCodes": [
+{
+"serviceCode": "WY"
+},
+{
+"serviceCode": "PJ"
+}
+]
+},
+{
+"serviceCodeRuleName": "AutomatedDigitalImaging",
+"serviceCodes": [
+{
+"serviceCode": "PJ"
+},
+{
+"serviceCode": "PK"
+}
+]
+},
+{
+"serviceCodeRuleName": "Advance Shipments",
+"description": "aka Data Staging with CIN2",
+"serviceCodes": [
+{
+"serviceCode": "PT"
+},
+{
+"serviceCode": "PU"
+},
+{
+"serviceCode": "PV"
+},
+{
+"serviceCode": "PW"
+}
+]
+},
+{
+"serviceCodeRuleName": "Dangerous Good",
+"serviceCodes": [
+{
+"serviceCode": "TV"
+},
+{
+"serviceCode": "HE"
+}
+]
+},
+{
+"serviceCodeRuleName": "Dangerous Good",
+"serviceCodes": [
+{
+"serviceCode": "TV"
+},
+{
+"serviceCode": "HC"
+}
+]
+},
+{
+"serviceCodeRuleName": "Dangerous Good",
+"serviceCodes": [
+{
+"serviceCode": "HN"
+},
+{
+"serviceCode": "HE"
+}
+]
+},
+{
+"serviceCodeRuleName": "Dangerous Good",
+"serviceCodes": [
+{
+"serviceCode": "HL"
+},
+{
+"serviceCode": "HE"
+}
+]
+},
+{
+"serviceCodeRuleName": "Billing services",
+"serviceCodes": [
+{
+"serviceCode": "DD"
+},
+{
+"serviceCode": "DT"
+},
+{
+"serviceCode": "DU"
+},
+{
+"serviceCode": "DS"
+}
+]
+},
+{
+"serviceCodeRuleName": "Insurance",
+"serviceCodes": [
+{
+"serviceCode": "II"
+},
+{
+"serviceCode": "IB"
+}
+]
+},
+{
+"serviceCodeRuleName": "Labelfree Shipments",
+"serviceCodes": [
+{
+"serviceCode": "HH"
+},
+{
+"serviceCode": "PZ"
+}
+]
+},
+{
+"serviceCodeRuleName": "Billing services",
+"serviceCodes": [
+{
+"serviceCode": "PZ"
+},
+{
+"serviceCode": "HE"
+}
+]
+},
+{
+"serviceCodeRuleName": "Labelfree Shipments",
+"serviceCodes": [
+{
+"serviceCode": "PZ"
+},
+{
+"serviceCode": "HC"
+}
+]
+},
+{
+"serviceCodeRuleName": "Neutral label",
+"serviceCodes": [
+{
+"serviceCode": "HH"
+},
+{
+"serviceCode": "PP"
+}
+]
+},
+{
+"serviceCodeRuleName": "Billing services",
+"serviceCodes": [
+{
+"serviceCode": "PP"
+},
+{
+"serviceCode": "HK"
+}
+]
+},
+{
+"serviceCodeRuleName": "Billing services",
+"serviceCodes": [
+{
+"serviceCode": "PP"
+},
+{
+"serviceCode": "HB"
+}
+]
+},
+{
+"serviceCodeRuleName": "Billing services",
+"serviceCodes": [
+{
+"serviceCode": "PP"
+},
+{
+"serviceCode": "HE"
+}
+]
+},
+{
+"serviceCodeRuleName": "Billing services",
+"serviceCodes": [
+{
+"serviceCode": "PP"
+},
+{
+"serviceCode": "HU"
+}
+]
+},
+{
+"serviceCodeRuleName": "Neutral label",
+"serviceCodes": [
+{
+"serviceCode": "PP"
+},
+{
+"serviceCode": "HN"
+}
+]
+},
+{
+"serviceCodeRuleName": "Neutral label",
+"serviceCodes": [
+{
+"serviceCode": "PP"
+},
+{
+"serviceCode": "HL"
+}
+]
+},
+{
+"serviceCodeRuleName": "Neutral label",
+"serviceCodes": [
+{
+"serviceCode": "PP"
+},
+{
+"serviceCode": "LT"
+}
+]
+},
+{
+"serviceCodeRuleName": "Neutral label",
+"serviceCodes": [
+{
+"serviceCode": "PP"
+},
+{
+"serviceCode": "HD"
+}
+]
+},
+{
+"serviceCodeRuleName": "Neutral label",
+"serviceCodes": [
+{
+"serviceCode": "PP"
+},
+{
+"serviceCode": "HC"
+}
+]
+},
+{
+"serviceCodeRuleName": "Neutral label",
+"serviceCodes": [
+{
+"serviceCode": "PP"
+},
+{
+"serviceCode": "HY"
+}
+]
+},
+{
+"serviceCodeRuleName": "Neutral label",
+"serviceCodes": [
+{
+"serviceCode": "PP"
+},
+{
+"serviceCode": "HM"
+}
+]
+},
+{
+"serviceCodeRuleName": "Billing services",
+"serviceCodes": [
+{
+"serviceCode": "HX"
+},
+{
+"serviceCode": "PP"
+}
+]
+},
+{
+"serviceCodeRuleName": "Signature services",
+"serviceCodes": [
+{
+"serviceCode": "SD"
+},
+{
+"serviceCode": "SX"
+}
+]
+},
+{
+"serviceCodeRuleName": "Signature services",
+"serviceCodes": [
+{
+"serviceCode": "SF"
+},
+{
+"serviceCode": "SX"
+}
+]
+}
+],
+"pickupCapabilities": {
+"nextBusinessDay": false,
+"localCutoffDateAndTime": "2025-08-27T13:15:00",
+"GMTCutoffTime": "13:45:00",
+"pickupEarliest": "10:30:00",
+"pickupLatest": "17:30:00",
+"originServiceAreaCode": "ICN",
+"originFacilityAreaCode": "GSX",
+"pickupAdditionalDays": 0,
+"pickupDayOfWeek": 3
+},
+"deliveryCapabilities": {
+"deliveryTypeCode": "QDDF",
+"estimatedDeliveryDateAndTime": "2025-08-28T12:00:00",
+"destinationServiceAreaCode": "SGN",
+"destinationFacilityAreaCode": "SSS",
+"deliveryAdditionalDays": 0,
+"deliveryDayOfWeek": 4,
+"totalTransitDays": 1
+},
+"pricingDate": "2025-08-26"
+}

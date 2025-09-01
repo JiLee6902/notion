@@ -1,0 +1,17 @@
+{
+  "forgotPassword": {
+    "subject": "비밀번호 재설정 - {{companyName}}",
+    "greeting": "안녕하세요 {{userName}}님,",
+    "message": "{{companyName}} 계정의 비밀번호 재설정 요청을 받았습니다. 본인이 요청하신 것이 맞다면 아래 버튼을 클릭하여 새 비밀번호를 설정해주세요:",
+    "buttonText": "비밀번호 재설정하기",
+    "buttonUrl": "{{resetUrl}}",
+    "securityNote": "보안 알림: 보안을 위해 이 링크는 {{expiresIn}} 후에 만료됩니다.",
+    "ignoreText": "비밀번호 재설정을 요청하지 않으셨다면 이 이메일을 무시하셔도 됩니다. 비밀번호는 변경되지 않습니다.",
+    "footer": "감사합니다,<br/><strong>{{companyName}} 팀</strong>",
+    "automated": "이것은 자동 발송 메시지입니다. 회신하지 마세요."
+  },
+  "common": {
+    "companyName": "히텍",
+    "supportEmail": "support@hitek.com"
+  }
+}

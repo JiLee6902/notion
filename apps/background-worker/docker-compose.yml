@@ -1,0 +1,16 @@
+services:
+  background-worker:
+    image: hitekhub/watch-background-worker:latest
+    container_name: watch-background-worker
+    ports:
+      - '3002:3002'
+    env_file:
+      - .env
+    volumes:
+      - ./logs:/app/data/logs
+    networks:
+      - watch_network
+
+networks:
+  watch_network:
+    external: true

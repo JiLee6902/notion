@@ -1,0 +1,675 @@
+{
+    "name": "places/ChIJj61dQgK6j4AR4GeTYWZsKWw",
+    "id": "ChIJj61dQgK6j4AR4GeTYWZsKWw",
+    "types": [
+        "corporate_office",
+        "point_of_interest",
+        "establishment"
+    ],
+    "nationalPhoneNumber": "(650) 253-0000",
+    "internationalPhoneNumber": "+1 650-253-0000",
+    "formattedAddress": "1600 Amphitheatre Pkwy, Mountain View, CA 94043, USA",
+    "addressComponents": [
+        {
+            "longText": "1600",
+            "shortText": "1600",
+            "types": [
+                "street_number"
+            ],
+            "languageCode": "en-US"
+        },
+        {
+            "longText": "Amphitheatre Parkway",
+            "shortText": "Amphitheatre Pkwy",
+            "types": [
+                "route"
+            ],
+            "languageCode": "en"
+        },
+        {
+            "longText": "Mountain View",
+            "shortText": "Mountain View",
+            "types": [
+                "locality",
+                "political"
+            ],
+            "languageCode": "en"
+        },
+        {
+            "longText": "Santa Clara County",
+            "shortText": "Santa Clara County",
+            "types": [
+                "administrative_area_level_2",
+                "political"
+            ],
+            "languageCode": "en"
+        },
+        {
+            "longText": "California",
+            "shortText": "CA",
+            "types": [
+                "administrative_area_level_1",
+                "political"
+            ],
+            "languageCode": "en"
+        },
+        {
+            "longText": "United States",
+            "shortText": "US",
+            "types": [
+                "country",
+                "political"
+            ],
+            "languageCode": "en"
+        },
+        {
+            "longText": "94043",
+            "shortText": "94043",
+            "types": [
+                "postal_code"
+            ],
+            "languageCode": "en-US"
+        }
+    ],
+    "plusCode": {
+        "globalCode": "849VCWC7+RV",
+        "compoundCode": "CWC7+RV Mountain View, CA, USA"
+    },
+    "location": {
+        "latitude": 37.4220541,
+        "longitude": -122.08532419999999
+    },
+    "viewport": {
+        "low": {
+            "latitude": 37.4206894697085,
+            "longitude": -122.08559193029149
+        },
+        "high": {
+            "latitude": 37.4233874302915,
+            "longitude": -122.08289396970851
+        }
+    },
+    "rating": 4.2,
+    "googleMapsUri": "https://maps.google.com/?cid=7793879817120868320&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAAYASAA",
+    "websiteUri": "https://about.google/locations/?region=north-america",
+    "regularOpeningHours": {
+        "openNow": false,
+        "periods": [
+            {
+                "open": {
+                    "day": 1,
+                    "hour": 8,
+                    "minute": 0
+                },
+                "close": {
+                    "day": 1,
+                    "hour": 17,
+                    "minute": 0
+                }
+            },
+            {
+                "open": {
+                    "day": 2,
+                    "hour": 8,
+                    "minute": 0
+                },
+                "close": {
+                    "day": 2,
+                    "hour": 17,
+                    "minute": 0
+                }
+            },
+            {
+                "open": {
+                    "day": 3,
+                    "hour": 8,
+                    "minute": 0
+                },
+                "close": {
+                    "day": 3,
+                    "hour": 17,
+                    "minute": 0
+                }
+            },
+            {
+                "open": {
+                    "day": 4,
+                    "hour": 8,
+                    "minute": 0
+                },
+                "close": {
+                    "day": 4,
+                    "hour": 17,
+                    "minute": 0
+                }
+            },
+            {
+                "open": {
+                    "day": 5,
+                    "hour": 8,
+                    "minute": 0
+                },
+                "close": {
+                    "day": 5,
+                    "hour": 17,
+                    "minute": 0
+                }
+            }
+        ],
+        "weekdayDescriptions": [
+            "Monday: 8:00 AM – 5:00 PM",
+            "Tuesday: 8:00 AM – 5:00 PM",
+            "Wednesday: 8:00 AM – 5:00 PM",
+            "Thursday: 8:00 AM – 5:00 PM",
+            "Friday: 8:00 AM – 5:00 PM",
+            "Saturday: Closed",
+            "Sunday: Closed"
+        ],
+        "nextOpenTime": "2025-08-12T15:00:00Z"
+    },
+    "utcOffsetMinutes": -420,
+    "adrFormatAddress": "\u003cspan class=\"street-address\"\u003e1600 Amphitheatre Pkwy\u003c/span\u003e, \u003cspan class=\"locality\"\u003eMountain View\u003c/span\u003e, \u003cspan class=\"region\"\u003eCA\u003c/span\u003e \u003cspan class=\"postal-code\"\u003e94043\u003c/span\u003e, \u003cspan class=\"country-name\"\u003eUSA\u003c/span\u003e",
+    "businessStatus": "OPERATIONAL",
+    "userRatingCount": 9583,
+    "iconMaskBaseUri": "https://maps.gstatic.com/mapfiles/place_api/icons/v2/generic_pinlet",
+    "iconBackgroundColor": "#7B9EB0",
+    "displayName": {
+        "text": "Googleplex",
+        "languageCode": "en"
+    },
+    "primaryTypeDisplayName": {
+        "text": "Corporate Office",
+        "languageCode": "en-US"
+    },
+    "currentOpeningHours": {
+        "openNow": false,
+        "periods": [
+            {
+                "open": {
+                    "day": 1,
+                    "hour": 8,
+                    "minute": 0,
+                    "date": {
+                        "year": 2025,
+                        "month": 8,
+                        "day": 18
+                    }
+                },
+                "close": {
+                    "day": 1,
+                    "hour": 17,
+                    "minute": 0,
+                    "date": {
+                        "year": 2025,
+                        "month": 8,
+                        "day": 18
+                    }
+                }
+            },
+            {
+                "open": {
+                    "day": 2,
+                    "hour": 8,
+                    "minute": 0,
+                    "date": {
+                        "year": 2025,
+                        "month": 8,
+                        "day": 12
+                    }
+                },
+                "close": {
+                    "day": 2,
+                    "hour": 17,
+                    "minute": 0,
+                    "date": {
+                        "year": 2025,
+                        "month": 8,
+                        "day": 12
+                    }
+                }
+            },
+            {
+                "open": {
+                    "day": 3,
+                    "hour": 8,
+                    "minute": 0,
+                    "date": {
+                        "year": 2025,
+                        "month": 8,
+                        "day": 13
+                    }
+                },
+                "close": {
+                    "day": 3,
+                    "hour": 17,
+                    "minute": 0,
+                    "date": {
+                        "year": 2025,
+                        "month": 8,
+                        "day": 13
+                    }
+                }
+            },
+            {
+                "open": {
+                    "day": 4,
+                    "hour": 8,
+                    "minute": 0,
+                    "date": {
+                        "year": 2025,
+                        "month": 8,
+                        "day": 14
+                    }
+                },
+                "close": {
+                    "day": 4,
+                    "hour": 17,
+                    "minute": 0,
+                    "date": {
+                        "year": 2025,
+                        "month": 8,
+                        "day": 14
+                    }
+                }
+            },
+            {
+                "open": {
+                    "day": 5,
+                    "hour": 8,
+                    "minute": 0,
+                    "date": {
+                        "year": 2025,
+                        "month": 8,
+                        "day": 15
+                    }
+                },
+                "close": {
+                    "day": 5,
+                    "hour": 17,
+                    "minute": 0,
+                    "date": {
+                        "year": 2025,
+                        "month": 8,
+                        "day": 15
+                    }
+                }
+            }
+        ],
+        "weekdayDescriptions": [
+            "Monday: 8:00 AM – 5:00 PM",
+            "Tuesday: 8:00 AM – 5:00 PM",
+            "Wednesday: 8:00 AM – 5:00 PM",
+            "Thursday: 8:00 AM – 5:00 PM",
+            "Friday: 8:00 AM – 5:00 PM",
+            "Saturday: Closed",
+            "Sunday: Closed"
+        ],
+        "nextOpenTime": "2025-08-12T15:00:00Z"
+    },
+    "primaryType": "corporate_office",
+    "shortFormattedAddress": "1600 Amphitheatre Pkwy, Mountain View",
+    "editorialSummary": {
+        "text": "The global headquarters of Google, this campus encompasses offices, green space & recreation areas.",
+        "languageCode": "en"
+    },
+    "reviews": [
+        {
+            "name": "places/ChIJj61dQgK6j4AR4GeTYWZsKWw/reviews/ChZDSUhNMG9nS0VJQ0FnSUNwcDdTY2N3EAE",
+            "relativePublishTimeDescription": "2 years ago",
+            "rating": 2,
+            "text": {
+                "text": "So disapointed! Everywhere in the internet is marked that there is a Google Store (similar to Apple) but no, here is absolutely nothing for public - even the water in the public toilet did not work. My family just told me to sell my android phone ... sad all the way from Switzerland, just to see the (pretty nice) Googleplex from the outside",
+                "languageCode": "en"
+            },
+            "originalText": {
+                "text": "So disapointed! Everywhere in the internet is marked that there is a Google Store (similar to Apple) but no, here is absolutely nothing for public - even the water in the public toilet did not work. My family just told me to sell my android phone ... sad all the way from Switzerland, just to see the (pretty nice) Googleplex from the outside",
+                "languageCode": "en"
+            },
+            "authorAttribution": {
+                "displayName": "Manuela T.",
+                "uri": "https://www.google.com/maps/contrib/108462846957530819199/reviews",
+                "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjU6p8yhk7HrJRMRvN1LeUFVDidqVKflyjgf9JcETCbZDMLwaENUJQ=s128-c0x00000000-cc-rp-mo-ba5"
+            },
+            "publishTime": "2023-08-11T18:11:45.700605Z",
+            "flagContentUri": "https://www.google.com/local/review/rap/report?postId=ChZDSUhNMG9nS0VJQ0FnSUNwcDdTY2N3EAE&d=17924085&t=1",
+            "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNwcDdTY2N3EAE!2m1!1s0x808fba02425dad8f:0x6c296c66619367e0"
+        },
+        {
+            "name": "places/ChIJj61dQgK6j4AR4GeTYWZsKWw/reviews/ChdDSUhNMG9nS0VJQ0FnSUNnaTUzcjBRRRAB",
+            "relativePublishTimeDescription": "7 years ago",
+            "rating": 5,
+            "text": {
+                "text": "Love this company! Even though visitors cannot enter their office, but you can enjoy the awesome and beautiful outdoor area. It's pretty cool that sometimes you also can see some employees do exercise in the area.",
+                "languageCode": "en"
+            },
+            "originalText": {
+                "text": "Love this company! Even though visitors cannot enter their office, but you can enjoy the awesome and beautiful outdoor area. It's pretty cool that sometimes you also can see some employees do exercise in the area.",
+                "languageCode": "en"
+            },
+            "authorAttribution": {
+                "displayName": "Kate Shao",
+                "uri": "https://www.google.com/maps/contrib/103048140955897851689/reviews",
+                "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjV5WTn4a48Nqj2g3ogrfCYTv9KSssYPBwhB_Of3tP4iep3DIzn2Dg=s128-c0x00000000-cc-rp-mo-ba7"
+            },
+            "publishTime": "2018-07-06T03:43:14.635Z",
+            "flagContentUri": "https://www.google.com/local/review/rap/report?postId=ChdDSUhNMG9nS0VJQ0FnSUNnaTUzcjBRRRAB&d=17924085&t=1",
+            "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNnaTUzcjBRRRAB!2m1!1s0x808fba02425dad8f:0x6c296c66619367e0"
+        },
+        {
+            "name": "places/ChIJj61dQgK6j4AR4GeTYWZsKWw/reviews/ChdDSUhNMG9nS0VJQ0FnSUNvOVp6UXF3RRAB",
+            "relativePublishTimeDescription": "6 years ago",
+            "rating": 5,
+            "text": {
+                "text": "A different world, completely unique experience, place where someone doesn't like to come out after entering into the campus.\nGood Headquarters, Mountain View (Silicon Valley), California, United States of America",
+                "languageCode": "en"
+            },
+            "originalText": {
+                "text": "A different world, completely unique experience, place where someone doesn't like to come out after entering into the campus.\nGood Headquarters, Mountain View (Silicon Valley), California, United States of America",
+                "languageCode": "en"
+            },
+            "authorAttribution": {
+                "displayName": "Ishwor Bhusal",
+                "uri": "https://www.google.com/maps/contrib/108184535434220105394/reviews",
+                "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjVNcqmLhOx7UQC3_i-VMbZjXpCxIinFrcZM2FdbMupjXpvK5vWx6A=s128-c0x00000000-cc-rp-mo-ba5"
+            },
+            "publishTime": "2019-02-22T04:27:41.683595Z",
+            "flagContentUri": "https://www.google.com/local/review/rap/report?postId=ChdDSUhNMG9nS0VJQ0FnSUNvOVp6UXF3RRAB&d=17924085&t=1",
+            "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNvOVp6UXF3RRAB!2m1!1s0x808fba02425dad8f:0x6c296c66619367e0"
+        },
+        {
+            "name": "places/ChIJj61dQgK6j4AR4GeTYWZsKWw/reviews/ChdDSUhNMG9nS0VJQ0FnSURBaTVqVHF3RRAB",
+            "relativePublishTimeDescription": "8 years ago",
+            "rating": 5,
+            "text": {
+                "text": "Amazing and welcoming google complex in Silicon Valley. It is open to public. You can take a colourful google bike for free and take a tour in the campus. You can feel the philosophy of google in the campus which encourages its employees to think freely. A must visit place in Silicon Valley. After visiting apple headquarters and experiencing that there is nothing to do there i really enjoyed my googleplex visit.",
+                "languageCode": "en"
+            },
+            "originalText": {
+                "text": "Amazing and welcoming google complex in Silicon Valley. It is open to public. You can take a colourful google bike for free and take a tour in the campus. You can feel the philosophy of google in the campus which encourages its employees to think freely. A must visit place in Silicon Valley. After visiting apple headquarters and experiencing that there is nothing to do there i really enjoyed my googleplex visit.",
+                "languageCode": "en"
+            },
+            "authorAttribution": {
+                "displayName": "Okan S",
+                "uri": "https://www.google.com/maps/contrib/105190000182767225922/reviews",
+                "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocLk_8e_bxzQtxapb8yJeL_H6Yt28EqDOrvmXmvpkqLaDWIwAg=s128-c0x00000000-cc-rp-mo-ba6"
+            },
+            "publishTime": "2017-03-24T22:12:40.205Z",
+            "flagContentUri": "https://www.google.com/local/review/rap/report?postId=ChdDSUhNMG9nS0VJQ0FnSURBaTVqVHF3RRAB&d=17924085&t=1",
+            "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURBaTVqVHF3RRAB!2m1!1s0x808fba02425dad8f:0x6c296c66619367e0"
+        },
+        {
+            "name": "places/ChIJj61dQgK6j4AR4GeTYWZsKWw/reviews/ChZDSUhNMG9nS0VJQ0FnSURnLWRPUmJnEAE",
+            "relativePublishTimeDescription": "7 years ago",
+            "rating": 5,
+            "text": {
+                "text": "What a superb campus, the towers are named after years which seems a cool idea.\nThe whole campus is clean and googles finds their way with beautiful small small gardens.\nA wonderful campus to work in.",
+                "languageCode": "en"
+            },
+            "originalText": {
+                "text": "What a superb campus, the towers are named after years which seems a cool idea.\nThe whole campus is clean and googles finds their way with beautiful small small gardens.\nA wonderful campus to work in.",
+                "languageCode": "en"
+            },
+            "authorAttribution": {
+                "displayName": "Alam Shaikh",
+                "uri": "https://www.google.com/maps/contrib/108938807147814555272/reviews",
+                "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocJ8Vb21m1udmNnOu3UKFzT5ueEayRBy3Ot2EZ-WhqoVGxlFG0J_=s128-c0x00000000-cc-rp-mo-ba7"
+            },
+            "publishTime": "2017-10-16T12:13:09.396Z",
+            "flagContentUri": "https://www.google.com/local/review/rap/report?postId=ChZDSUhNMG9nS0VJQ0FnSURnLWRPUmJnEAE&d=17924085&t=1",
+            "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURnLWRPUmJnEAE!2m1!1s0x808fba02425dad8f:0x6c296c66619367e0"
+        }
+    ],
+    "photos": [
+        {
+            "name": "places/ChIJj61dQgK6j4AR4GeTYWZsKWw/photos/ATKogpehGcP8Q_-rwdMHAl3VdxcSrcI3NtOzLQFsLDroDm1BifE1Y1Ljr7emvSNWcfFvMi42hXhNIkpXuv02iTOZTKvZgvBGZq3TCSiDgS4VZsIVhhlMBBi9s2ZX7rM1u-IBhzZfCoAL17CIA5M2TgUdhNXjoYZGxHq5_qiVrkd3mD15QjCFxdud6mVy9qDcm4ap7V1Klt8GpyCSrp6ONAK2yBWL5FLpyVALABIlgu1wuI3CDB4HudVLo7UqAHvkfKz72c5EJjS1Vvb5A-PiV-pJBiu5b0d_h4jhFgmPiC2_OOtdukegPC0-I6sK0kTEauAyPs8QNobzZgBtq6O7VDqiGQXDZL4wBXds8R_8i4M7AkflOfMjwRYfMNFM96i8MAjmlxpISh1LpG-qe50wtHz-mivxzkJbkX2YkFfMXzVK4cm_yFk",
+            "widthPx": 4032,
+            "heightPx": 3024,
+            "authorAttributions": [
+                {
+                    "displayName": "Mark Yan",
+                    "uri": "https://maps.google.com/maps/contrib/104861146276467007354",
+                    "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjXvHp8Kg932h80MpoDSJ_Sl4FQ-XPMd6zFK8LllY7GpoqivreKYsA=s100-p-k-no-mo"
+                }
+            ],
+            "flagContentUri": "https://www.google.com/local/imagery/report/?cb_client=maps_api_places.places_api&image_key=!1e10!2sCIHM0ogKEICAgIDxvduFkgE&hl=en-US",
+            "googleMapsUri": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sCIHM0ogKEICAgIDxvduFkgE!2e10!4m2!3m1!1s0x808fba02425dad8f:0x6c296c66619367e0"
+        },
+        {
+            "name": "places/ChIJj61dQgK6j4AR4GeTYWZsKWw/photos/ATKogpcBPXXD7A70MijsZwT1H_L1Mb4l-pEfpwRpYb7YbdYJ3FeL18izeZ0_OPKBB3YfbDH8wDF2P48spu2icAc3ASwDuL4B2ZI7f7wEMS5-9rkPxsqodeIX1dMaoCbDgN83AElza22wyA0q1lQ8PMhSLZ2XY0rQUjvRVyZD0v0KimZbLTkWevRbQtKRU5pJmIAjwnSPpyjd8jZSoedI2tYoEam_iEv0UBjzYSfcsXMJgYuM0rRHtEIEwgok5wG4ZvhxSWP2XQwuTQ3REWOnuKbMvO4vi4vgjB6WWO-kzO07zeKBsZ2Y_yGJ3M7FldPC3QY4_9iSyB5szTKKNPuclk4x_59CS4egBW8zC0exXg04IpyIgaWuXSc-LcBL_bRnAfhL9_RQcRb8zQf1Rl8HbT0RUibHcw1-ekmOH-XsjWRtp_lvkqml",
+            "widthPx": 800,
+            "heightPx": 600,
+            "authorAttributions": [
+                {
+                    "displayName": "Hamid Rs",
+                    "uri": "https://maps.google.com/maps/contrib/110013516674213805914",
+                    "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjVXNBGL4MQFCYiPVcSbS3lP784A5HhJdLww8KRV_p0rJmsbIFRp=s100-p-k-no-mo"
+                }
+            ],
+            "flagContentUri": "https://www.google.com/local/imagery/report/?cb_client=maps_api_places.places_api&image_key=!1e10!2sCIHM0ogKEICAgIDksJ6Y-wE&hl=en-US",
+            "googleMapsUri": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sCIHM0ogKEICAgIDksJ6Y-wE!2e10!4m2!3m1!1s0x808fba02425dad8f:0x6c296c66619367e0"
+        },
+        {
+            "name": "places/ChIJj61dQgK6j4AR4GeTYWZsKWw/photos/ATKogpdN-BY19mHHfT_PJre0Rsz5-SXTK5Qxs3RcOOaOLwriA69ZzCSqhk4UR9kVcstTxR9agAix5dfYUnnkUYhVEq_AM8v8xzobZAg74l9DbaDcBbz7wAU3_pZ3sYhB84fNg9hL3GT6dUWagDgIwktLn8Sf5jIeIVa5mC9zw0-LbLcMkXyPx4YMMs0EognYwX0_JhaJq8O4lGsiLfuwRO7-aesRRAkcqtXeDKBngNKVq4j9kAs7GoEnoyqJQuBQVOMYBRd-_kBPYozMX1CNRgGBHAACG6WJuu9Sp9spK8OKNZcEqC_ZTHEWgJFVgbTjmAzr41k0dIYzzNHuYGyJtfpgzPxxFjqg9steDzHC23GKJx-4nqfxQqN9RVeypIi6ETRlifsMpx8InBfQgjAqE7O2kLTqvuhI7aTyBTW2iB_vaI6TCw",
+            "widthPx": 1731,
+            "heightPx": 1154,
+            "authorAttributions": [
+                {
+                    "displayName": "Klugtscheisser",
+                    "uri": "https://maps.google.com/maps/contrib/117855073372519923016",
+                    "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjU6PT3ABCHridyZr865fsoEw3547yYuOh6F5bb4ob5n1G3oEL9_=s100-p-k-no-mo"
+                }
+            ],
+            "flagContentUri": "https://www.google.com/local/imagery/report/?cb_client=maps_api_places.places_api&image_key=!1e10!2sCIHM0ogKEICAgIDu6rucEg&hl=en-US",
+            "googleMapsUri": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sCIHM0ogKEICAgIDu6rucEg!2e10!4m2!3m1!1s0x808fba02425dad8f:0x6c296c66619367e0"
+        },
+        {
+            "name": "places/ChIJj61dQgK6j4AR4GeTYWZsKWw/photos/ATKogpdSXaeiqGcs3GyxDDsCapyQ-R7VAGLV9lMdB-2qXdmJIAK4zzmjby5amojRBjVRElbd908y9yO5iWtYDVQCETRfDcoyEF572S-cu0KgOoDUciG4i2vXFitNWJdY7ra0LXlKhBoAcVhO9fNTI2H2iJqwBa9mFV8t8XV7dNJe6AMfTA4pGCMji_5hpufzPX6TZptH7RZyZHYbNi114R0Q_OX9GEvWt77pKxSIf05LMRst0XiC1E-18HnJDIvlTofOE-n2tskszsi_WR_8kuzc_jQmbZMc_feMHcWE54qWWRTvGIMOP_Y9p3Z7tvSGIaoUZYsv1kvkXDZOSxDsMJzzmgclkjg_bY40Ff2WvNZxULGSLdGA3M4c_Pe4L9NmudP9Wdny5FcWSfMYmr6PpbYM3N926h2LJPbN8ehmE76eFMSr6w",
+            "widthPx": 2160,
+            "heightPx": 3840,
+            "authorAttributions": [
+                {
+                    "displayName": "Sujeet Gandhi",
+                    "uri": "https://maps.google.com/maps/contrib/118093053508680527395",
+                    "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjWjl4JFFiWDvEhaJAsvef7TnH7TBupAqnBhnuSXJRDdu9K1sjAryQ=s100-p-k-no-mo"
+                }
+            ],
+            "flagContentUri": "https://www.google.com/local/imagery/report/?cb_client=maps_api_places.places_api&image_key=!1e10!2sCIHM0ogKEICAgICO9qnbMQ&hl=en-US",
+            "googleMapsUri": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sCIHM0ogKEICAgICO9qnbMQ!2e10!4m2!3m1!1s0x808fba02425dad8f:0x6c296c66619367e0"
+        },
+        {
+            "name": "places/ChIJj61dQgK6j4AR4GeTYWZsKWw/photos/ATKogpd6Yacz2MWZB1EN5Hgbp2biDd-W5Os_OZiH3dLgtZVtR67LltXgKvFDmWTZPvYo-GhtSRxflg-kO4agNzuywN2bIWiXU4GvQeZhYWgGzWVoFLp7onxblvsUf6zN6KRK1U0aGaXBlm5oFoN7aN6VuXNNBze51xLz0AymiGsTO62n7V4ILxEACdXOLkTJK5XD4vEhEA52M9vUEKhDG9mav1JGSuiUt-mDhmMzSVxfRqPUeiEmNug5ehuBEIw2MJgST3FEEdHg4Vw1q9_BD9pUYTflrTRNrZZ6pi1X-Nqy7t3XLO5sj5msauzxJpYw7ijzrrd7Vc6FogSfAOZzkNwV053Ru6Jy18QggvnUZuRt65OyQwoTenJtM1t-b4WBf3tFncHfhErUWEpsFPbiXu61x7SRFbIMAqLFo2UE8GmO28rDA3pY",
+            "widthPx": 4032,
+            "heightPx": 3024,
+            "authorAttributions": [
+                {
+                    "displayName": "M Black",
+                    "uri": "https://maps.google.com/maps/contrib/114413596564141765014",
+                    "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocKbK22FmfemGpuG4XiMS45UWnIv7Dp4hfYk57cmMHM8PIroILSC=s100-p-k-no-mo"
+                }
+            ],
+            "flagContentUri": "https://www.google.com/local/imagery/report/?cb_client=maps_api_places.places_api&image_key=!1e10!2sCIHM0ogKEICAgICOxtGj7wE&hl=en-US",
+            "googleMapsUri": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sCIHM0ogKEICAgICOxtGj7wE!2e10!4m2!3m1!1s0x808fba02425dad8f:0x6c296c66619367e0"
+        },
+        {
+            "name": "places/ChIJj61dQgK6j4AR4GeTYWZsKWw/photos/ATKogpdu3RYT7-EIWiXFuriPj8qYBTqM0lJCcBspMmqFWQU8Ypkj7t8PA36rtl0bYOshwH-YkinGlHv0pVF-8svxPC9aDYqAjASyEubacrgzx61y0SRZ_UnZql7F-3ChwnDv9q81ctinq3XkECsV36DqHu0BqWnNsZakn22Hb34lXqlbgGa1IIqhuWFOGY_oYQDyaKZBJ8scEWYy_HScDb3xAZous6X15pbf3pL9XDN2oXfySXp0BeuXXmKqwp9HuxLurJ1j6dKcLH1lSjIqwZFKFTRXMoe-AUN1ovWCDa_Nv2EsQldicKm72sf8j5A6aTXH-nksKDvMXAjeu4932G3-LPUqV7_7XBrJOKv8UTCl6CUqUWTQ9j07o7e1WQXcX431ab-yiaQYAh82uBcEx6Nb2ydKscXmCaNTaoRQpZbtqgnRFQNr",
+            "widthPx": 4032,
+            "heightPx": 3024,
+            "authorAttributions": [
+                {
+                    "displayName": "Mark Yan",
+                    "uri": "https://maps.google.com/maps/contrib/104861146276467007354",
+                    "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjXvHp8Kg932h80MpoDSJ_Sl4FQ-XPMd6zFK8LllY7GpoqivreKYsA=s100-p-k-no-mo"
+                }
+            ],
+            "flagContentUri": "https://www.google.com/local/imagery/report/?cb_client=maps_api_places.places_api&image_key=!1e10!2sCIHM0ogKEICAgIDxvduF0gE&hl=en-US",
+            "googleMapsUri": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sCIHM0ogKEICAgIDxvduF0gE!2e10!4m2!3m1!1s0x808fba02425dad8f:0x6c296c66619367e0"
+        },
+        {
+            "name": "places/ChIJj61dQgK6j4AR4GeTYWZsKWw/photos/ATKogpd5oRkuB1MYm6pslyRaw5WFItxbGYg_ZCpO6veuma93VJ_XFq4ie6pKWyPKR6TB_uyihnZIqZLNLfmDs9OB5peWgqEyNDxuNeBTiZIuI6D4HbXMvVLuWmFVwHSrpTvqYn84oQyII8KxX4ZsgkAqxgvuoVyEJUv5XIebAOK70xB04o2TuhwxGQkPWHCPT1Tvk1wAM_0P9RWnHqG9NpCjIz50kYKNhSusaqd89mZQmwNjhMriprgh64PN3xKFA961BUkMswPfOEnNcA9V3RWPmDDpxYoMkYnKuXiVKhAQ2YL2beOnB0qfZ1a_GSfFADijPyuG4xWiUEsnDpyfUn8SMSnox40g9uQkz1VlHHIrrgweDPy9uoKbvkW0P3aGTVlhbKnalMlN8R_cvUR5faBi8OEfCv15wGbj5rb65ue-cVbNnA",
+            "widthPx": 3648,
+            "heightPx": 2736,
+            "authorAttributions": [
+                {
+                    "displayName": "Dennis Chen",
+                    "uri": "https://maps.google.com/maps/contrib/114329150188589157095",
+                    "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjUoqxotTOUVCK4sSbehmsqvK9dqhD24JYdP5YIkP-4lIDKx5DlP=s100-p-k-no-mo"
+                }
+            ],
+            "flagContentUri": "https://www.google.com/local/imagery/report/?cb_client=maps_api_places.places_api&image_key=!1e10!2sCIHM0ogKEICAgICctruhBw&hl=en-US",
+            "googleMapsUri": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sCIHM0ogKEICAgICctruhBw!2e10!4m2!3m1!1s0x808fba02425dad8f:0x6c296c66619367e0"
+        },
+        {
+            "name": "places/ChIJj61dQgK6j4AR4GeTYWZsKWw/photos/ATKogpcMFltS22bjIiUIljZwbiosmdiolA8SrJej4dSfEP5vRPQWbTvnzSZQ-aEhF6C3S5xHBAC9VLiZB9F5o9UtCifDs8ERyLuuXpwgBjYUP5HDPOiUxLzPQsTvcDd38javuM0D8cjALb7amP3UItsOAq9-yicztV_ID67iWMJRWc6ZvDSyiWbr_luEftAdfBxxC4OQJp4a8TYLtwjqoHJWQRoVPxpc9wp1MmVLbw8pkGBFtfZnynDTPNPr_jt0XjMCUZIV8Wq-sJaEpVVaGVsFW1Z5GyM809NP8Oh02dHEEiwYDxqUaQUeQsC2k-3OpunCpfR941tY2rbmZeiqv2ZcsbvF9Zlzd7Kpn_FzdNHKt0DRVoSXqqyKtwI8Q9beS9p3-qDrpRv5c1nuRM7tPDE_jb6Nv1rYWTH5tVFuYffdzn-9ww",
+            "widthPx": 1731,
+            "heightPx": 1154,
+            "authorAttributions": [
+                {
+                    "displayName": "Klugtscheisser",
+                    "uri": "https://maps.google.com/maps/contrib/117855073372519923016",
+                    "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjU6PT3ABCHridyZr865fsoEw3547yYuOh6F5bb4ob5n1G3oEL9_=s100-p-k-no-mo"
+                }
+            ],
+            "flagContentUri": "https://www.google.com/local/imagery/report/?cb_client=maps_api_places.places_api&image_key=!1e10!2sCIHM0ogKEICAgIDu6rucYg&hl=en-US",
+            "googleMapsUri": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sCIHM0ogKEICAgIDu6rucYg!2e10!4m2!3m1!1s0x808fba02425dad8f:0x6c296c66619367e0"
+        },
+        {
+            "name": "places/ChIJj61dQgK6j4AR4GeTYWZsKWw/photos/ATKogpcx1dOnj_oc-QhxRX9sbKioaqtfNEgeUsRk6nIEgzDq9s2OuzbMgd7ip1vo8AzESBKJkouB8lo5sNpW_KacOuk_oc7bpLc8XCEFMOiRiYAsyx-ZZXc4m2-8C0KSuy8R0kXvjePDefzAnj1OS_lqzcPN974aoEyxhC2t2YSSkm_6IEOPNA3XrhR4-YJJXzaYtrU5boUalUOa9nHihvHbzWAgPYN9uLwxuMVJzAyW3nFfMSQD1Iha3NBzXYgyW_7z-tXmlWNxDqotMAYZqy1rlHjhPIFEaTCy5j_FbhSIr9REKFqLa0wettf0mzBz9rk2zqYUNl8tedAd5TLPQVCjhdNzSnJ4r82JHtBZ9Xd1NWjkuVJcmOzXrlswa27tptCs2mQL9gVrsRV2algBLp3BrHea-Asm_1k7gVAkX_U1QOsSOw",
+            "widthPx": 4032,
+            "heightPx": 3024,
+            "authorAttributions": [
+                {
+                    "displayName": "Sheetal R Cvn",
+                    "uri": "https://maps.google.com/maps/contrib/107191996766333635743",
+                    "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjU6wGGiwkVpKWrErKU9ylF-rlTXeIcLW11Xsj7Fv24t6Z4fq_h7kQ=s100-p-k-no-mo"
+                }
+            ],
+            "flagContentUri": "https://www.google.com/local/imagery/report/?cb_client=maps_api_places.places_api&image_key=!1e10!2sCIHM0ogKEICAgICUiobibg&hl=en-US",
+            "googleMapsUri": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sCIHM0ogKEICAgICUiobibg!2e10!4m2!3m1!1s0x808fba02425dad8f:0x6c296c66619367e0"
+        },
+        {
+            "name": "places/ChIJj61dQgK6j4AR4GeTYWZsKWw/photos/ATKogpeGPB3lT0intkpdsi8fcTengFWQPlR--KlNzVsnt1lFxOIL-siF2botoC8spG4zWvkzJxkCtSuZ0ICYtVrOcIL4Q57pyuESDzskzLSkQ3m_nLw69LTdVScRRTZ3LZDrDFrqI_LLYNGiE00M0Q84Bbvjvs1IdffH_HPZo87sunJEOff9pLGs9ZDYtdJtOOFj3-6ev2OO94tSY53mNjF7Q10xWwIDbLEbszGXMhveY-3t85WvaUnbKiai1dzvQEnb18G7iVQZqMYgO1nKXsfBfV-1cT7hTF_1AodyRS4pGnEXyxD0Y6rniaiqhYO-FNeCQGBWkOLta79AbyK-G3YQNIw-_e0ab2ugQY8ZVbgAblGaNZw97xDq_hblT1AjsQvcjM2uG5GZmJeErLIH0hiSTrgPxqfpbs2KwDlUOtmGYOn1zP5l",
+            "widthPx": 4032,
+            "heightPx": 3024,
+            "authorAttributions": [
+                {
+                    "displayName": "Ishwor Bhusal",
+                    "uri": "https://maps.google.com/maps/contrib/108184535434220105394",
+                    "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjVNcqmLhOx7UQC3_i-VMbZjXpCxIinFrcZM2FdbMupjXpvK5vWx6A=s100-p-k-no-mo"
+                }
+            ],
+            "flagContentUri": "https://www.google.com/local/imagery/report/?cb_client=maps_api_places.places_api&image_key=!1e10!2sCIHM0ogKEICAgID45OCdwwE&hl=en-US",
+            "googleMapsUri": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sCIHM0ogKEICAgID45OCdwwE!2e10!4m2!3m1!1s0x808fba02425dad8f:0x6c296c66619367e0"
+        }
+    ],
+    "accessibilityOptions": {
+        "wheelchairAccessibleEntrance": true
+    },
+    "pureServiceAreaBusiness": false,
+    "addressDescriptor": {
+        "landmarks": [
+            {
+                "name": "places/ChIJN8KDNnq7j4AR18Xh9LVB4c4",
+                "placeId": "ChIJN8KDNnq7j4AR18Xh9LVB4c4",
+                "displayName": {
+                    "text": "Google B43",
+                    "languageCode": "en"
+                },
+                "types": [
+                    "establishment",
+                    "point_of_interest"
+                ],
+                "spatialRelationship": "AROUND_THE_CORNER",
+                "straightLineDistanceMeters": 124.09476,
+                "travelDistanceMeters": 250.82455
+            },
+            {
+                "name": "places/ChIJ1yjFJ1-7j4ARG_RVqFD1h7k",
+                "placeId": "ChIJ1yjFJ1-7j4ARG_RVqFD1h7k",
+                "displayName": {
+                    "text": "Google B40",
+                    "languageCode": "en"
+                },
+                "types": [
+                    "establishment",
+                    "point_of_interest"
+                ],
+                "straightLineDistanceMeters": 53.60039,
+                "travelDistanceMeters": 314.62506
+            },
+            {
+                "name": "places/ChIJ__8_MQK6j4ARJkaAR_f-2i4",
+                "placeId": "ChIJ__8_MQK6j4ARJkaAR_f-2i4",
+                "displayName": {
+                    "text": "Google Mountain View - 1098 Alta",
+                    "languageCode": "en"
+                },
+                "types": [
+                    "establishment",
+                    "point_of_interest"
+                ],
+                "straightLineDistanceMeters": 208.22464,
+                "travelDistanceMeters": 379.59464
+            },
+            {
+                "name": "places/ChIJL4yruhy6j4AR2SldohThsJo",
+                "placeId": "ChIJL4yruhy6j4AR2SldohThsJo",
+                "displayName": {
+                    "text": "Google Athletic Recreation Field Park (GARField)",
+                    "languageCode": "en"
+                },
+                "types": [
+                    "establishment",
+                    "point_of_interest"
+                ],
+                "straightLineDistanceMeters": 312.62656,
+                "travelDistanceMeters": 416.13907
+            },
+            {
+                "name": "places/ChIJdwb6oAO6j4AR5gRXNx3o6Ys",
+                "placeId": "ChIJdwb6oAO6j4AR5gRXNx3o6Ys",
+                "displayName": {
+                    "text": "1950 Charleston",
+                    "languageCode": "en"
+                },
+                "types": [
+                    "establishment",
+                    "point_of_interest",
+                    "transit_station"
+                ],
+                "straightLineDistanceMeters": 238.15001,
+                "travelDistanceMeters": 322.3637
+            }
+        ],
+        "areas": [
+            {
+                "name": "places/ChIJF4Yf2Ry7j4AR__1AkytDyAE",
+                "placeId": "ChIJF4Yf2Ry7j4AR__1AkytDyAE",
+                "displayName": {
+                    "text": "Googleplex",
+                    "languageCode": "en"
+                },
+                "containment": "WITHIN"
+            }
+        ]
+    },
+    "googleMapsLinks": {
+        "directionsUri": "https://www.google.com/maps/dir//''/data=!4m7!4m6!1m1!4e2!1m2!1m1!1s0x808fba02425dad8f:0x6c296c66619367e0!3e0?g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAAYASAA",
+        "placeUri": "https://maps.google.com/?cid=7793879817120868320&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAAYASAA",
+        "writeAReviewUri": "https://www.google.com/maps/place//data=!4m3!3m2!1s0x808fba02425dad8f:0x6c296c66619367e0!12e1?g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAAYASAA",
+        "reviewsUri": "https://www.google.com/maps/place//data=!4m4!3m3!1s0x808fba02425dad8f:0x6c296c66619367e0!9m1!1b1?g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAAYASAA",
+        "photosUri": "https://www.google.com/maps/place//data=!4m3!3m2!1s0x808fba02425dad8f:0x6c296c66619367e0!10e5?g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAAYASAA"
+    },
+    "timeZone": {
+        "id": "America/Los_Angeles"
+    },
+    "postalAddress": {
+        "regionCode": "US",
+        "languageCode": "en-US",
+        "postalCode": "94043",
+        "administrativeArea": "California",
+        "locality": "Mountain View",
+        "addressLines": [
+            "1600 Amphitheatre Pkwy"
+        ]
+    }
+}

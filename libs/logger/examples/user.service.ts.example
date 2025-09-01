@@ -1,0 +1,74 @@
+import { Injectable } from '@nestjs/common';
+import { AppLoggerService } from '@watch/logger';
+
+interface User {
+  id: string;
+  username: string;
+  email: string;
+  password: string; // This will be automatically masked in logs
+  token: string;    // This will be automatically masked in logs
+}
+
+@Injectable()
+export class UserService {
+  // Inject the logger with the service context
+  constructor(private readonly logger: AppLoggerService) {
+    // Optionally set context if not using LoggerModule.forContext()
+    this.logger.setContext('UserService');
+  }
+
+  /**
+   * Example method to get a user
+   */
+  async getUserById(id: string): Promise<User> {
+    this.logger.debug(`Getting user by id`, { userId: id });
+    
+    try {
+      // Mock user data
+      const user: User = {
+        id,
+        username: 'john.doe',
+        email: 'john.doe@example.com',
+        password: 'supersecret',  // Will be masked in logs
+        token: 'jwt-token-here',  // Will be masked in logs
+      };
+      
+      // Log successful retrieval (with sensitive data automatically masked)
+      this.logger.log(`Successfully retrieved user`, { user });
+      
+      return user;
+    } catch (error) {
+      // Log error with trace
+      this.logger.error(`Failed to retrieve user with id ${id}`, error.stack, null, { userId: id });
+      throw error;
+    }
+  }
+
+  /**
+   * Example method with complex data
+   */
+  async processUserAction(userId: string, action: string, payload: any): Promise<void> {
+    // Log action with additional metadata
+    this.logger.log('Processing user action', {
+      userId,
+      action,
+      payload,   // Any sensitive fields will be automatically masked
+      timestamp: new Date().toISOString(),
+    });
+    
+    // Additional verbose logging
+    this.logger.verbose('User action details', {
+      processingTime: 120,
+      systemState: 'ACTIVE',
+    });
+    
+    // Example warning log
+    if (action === 'delete') {
+      this.logger.warn('Critical user action detected', {
+        userId,
+        action,
+        requiresApproval: true,
+      });
+    }
+  }
+}

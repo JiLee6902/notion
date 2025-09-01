@@ -1,0 +1,16 @@
+services:
+  client-api:
+    image: hitekhub/watch-cms-api:latest
+    container_name: watch-cms-api
+    ports:
+      - '3001:3001'
+    env_file:
+      - .env
+    volumes:
+      - ./logs:/app/data/logs
+    networks:
+      - watch_network
+
+networks:
+  watch_network:
+    external: true

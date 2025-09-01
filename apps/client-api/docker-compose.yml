@@ -1,0 +1,16 @@
+services:
+  client-api:
+    image: hitekhub/watch-client-api:latest
+    container_name: watch-client-api
+    ports:
+      - '3000:3000'
+    env_file:
+      - .env
+    volumes:
+      - ./logs:/app/data/logs
+    networks:
+      - watch_network
+
+networks:
+  watch_network:
+    external: true

@@ -1,0 +1,117 @@
+{
+    "compilerOptions": {
+        "module": "commonjs",
+        "target": "ES2023",
+        "declaration": true,
+        "removeComments": true,
+        "emitDecoratorMetadata": true,
+        "experimentalDecorators": true,
+        "allowSyntheticDefaultImports": true,
+        "sourceMap": true,
+        "outDir": "./dist",
+        "baseUrl": "./",
+        "incremental": true,
+        "skipLibCheck": true,
+        "strictNullChecks": true,
+        "forceConsistentCasingInFileNames": true,
+        "noImplicitAny": false,
+        "strictBindCallApply": false,
+        "noFallthroughCasesInSwitch": false,
+        "paths": {
+            "@watch/common": [
+                "libs/common/src"
+            ],
+            "@watch/common/*": [
+                "libs/common/src/*"
+            ],
+            "@watch/core": [
+                "libs/core/src"
+            ],
+            "@watch/core/*": [
+                "libs/core/src/*"
+            ],
+            "@watch/database": [
+                "libs/database/src"
+            ],
+            "@watch/database/*": [
+                "libs/database/src/*"
+            ],
+            "@watch/entity": [
+                "libs/entity/src"
+            ],
+            "@watch/entity/*": [
+                "libs/entity/src/*"
+            ],
+            "@watch/enum": [
+                "libs/enum/src"
+            ],
+            "@watch/enum/*": [
+                "libs/enum/src/*"
+            ],
+            "@watch/error": [
+                "libs/error/src"
+            ],
+            "@watch/error/*": [
+                "libs/error/src/*"
+            ],
+            "@watch/kafka-core": [
+                "libs/kafka-core/src"
+            ],
+            "@watch/kafka-core/*": [
+                "libs/kafka-core/src/*"
+            ],
+            "@watch/logger": [
+                "libs/logger/src"
+            ],
+            "@watch/logger/*": [
+                "libs/logger/src/*"
+            ],
+            "@watch/portone": [
+                "libs/portone/src"
+            ],
+            "@watch/portone/*": [
+                "libs/portone/src/*"
+            ],
+            "@watch/redis": [
+                "libs/redis/src"
+            ],
+            "@watch/redis/*": [
+                "libs/redis/src/*"
+            ],
+            "@watch/upload-s3": [
+                "libs/upload-s3/src"
+            ],
+            "@watch/upload-s3/*": [
+                "libs/upload-s3/src/*"
+            ],
+            "@watch/dhl-express": [
+                "libs/dhl-express/src"
+            ],
+            "@watch/dhl-express/*": [
+                "libs/dhl-express/src/*"
+            ],
+            "@watch/shared-dto": [
+                "libs/shared-dto/src"
+            ],
+            "@watch/shared-dto/*": [
+                "libs/shared-dto/src/*"
+            ],
+            "@watch/google-maps": [
+                "libs/google-maps/src"
+            ],
+            "@watch/google-maps/*": [
+                "libs/google-maps/src/*"
+            ],
+            "@watch/kakao-map": [
+                "libs/kakao-map/src"
+            ],
+            "@watch/kakao-map/*": [
+                "libs/kakao-map/src/*"
+            ]
+        }
+    },
+    "include": [
+        "apps/**/*",
+        "libs/**/*"
+    ]
+}

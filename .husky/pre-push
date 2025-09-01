@@ -1,0 +1,4 @@
+#!/bin/sh
+
+echo "Running pre-push hook: Formatting and linting code..."
+npx lint-staged

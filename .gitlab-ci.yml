@@ -1,0 +1,214 @@
+image: docker:24
+stages:
+  - build_client_api
+  - deploy_client_api
+  - build_cms_api
+  - deploy_cms_api
+  - build_background_worker
+  - deploy_background_worker
+  - build_payment_processor
+  - deploy_payment_processor
+  - build_notification
+  - deploy_notification
+variables:
+  # Docker variables
+  DOCKER_ORG: ${DOCKER_USERNAME}
+  DOCKER_USERNAME: ${DOCKER_USERNAME}
+  DOCKER_PASSWORD: ${DOCKER_PASSWORD}
+
+  # EC2 instance variables
+  EC2_INSTANCE_DOMAIN: ${EC2_INSTANCE_DOMAIN}
+  EC2_INSTANCE_USER: ${EC2_INSTANCE_USER}
+  EC2_INSTANCE_PEM_FILE: ${EC2_INSTANCE_PEM_FILE}
+
+  # Docker image variables
+  CLIENT_API_IMAGE_NAME: ${DOCKER_CLIENT_API_IMAGE_NAME}
+  CMS_API_IMAGE_NAME: ${DOCKER_CMS_API_IMAGE_NAME}
+  BACKGROUND_WORKER_IMAGE_NAME: ${DOCKER_BACKGROUND_WORKER_IMAGE_NAME}
+  PAYMENT_PROCESSOR_IMAGE_NAME: ${DOCKER_PAYMENT_PROCESSOR_IMAGE_NAME}
+  NOTIFICATION_IMAGE_NAME: ${DOCKER_NOTIFICATION_IMAGE_NAME}
+
+# Job for building the 'client-api' module
+build_client_api:
+  stage: build_client_api
+  script:
+    - echo "${DOCKER_PASSWORD}" | docker login --username "${DOCKER_USERNAME}" --password-stdin
+    - docker info
+    - |
+      docker build \
+        --platform linux/amd64 \
+        -t "${DOCKER_ORG}/${CLIENT_API_IMAGE_NAME}:latest" \
+        -f Dockerfile-ClientAPI .
+      docker push "${DOCKER_ORG}/${CLIENT_API_IMAGE_NAME}:latest"
+  when: manual
+  rules:
+    - if: $CI_COMMIT_BRANCH == "develop" && $CI_PIPELINE_SOURCE == "push"
+
+# Job for building the 'cms-api' module
+build_cms_api:
+  stage: build_cms_api
+  script:
+    - echo "${DOCKER_PASSWORD}" | docker login --username "${DOCKER_USERNAME}" --password-stdin
+    - docker info
+    - |
+      docker build \
+        --platform linux/amd64 \
+        -t "${DOCKER_ORG}/${CMS_API_IMAGE_NAME}:latest" \
+        -f Dockerfile-CmsAPI .
+      docker push "${DOCKER_ORG}/${CMS_API_IMAGE_NAME}:latest"
+  when: manual
+  rules:
+    - if: $CI_COMMIT_BRANCH == "develop" && $CI_PIPELINE_SOURCE == "push"
+
+
+build_notification:
+  stage: build_notification
+  script:
+    - echo "${DOCKER_PASSWORD}" | docker login --username "${DOCKER_USERNAME}" --password-stdin
+    - docker info
+    - |
+      docker build \
+        --platform linux/amd64 \
+        -t "${DOCKER_ORG}/${NOTIFICATION_IMAGE_NAME}:latest" \
+        -f Dockerfile-Notification .
+      docker push "${DOCKER_ORG}/${NOTIFICATION_IMAGE_NAME}:latest"
+  when: manual
+  rules:
+    - if: $CI_COMMIT_BRANCH == "develop" && $CI_PIPELINE_SOURCE == "push"
+
+# Job for building the 'background_worker' module
+build_background_worker:
+  stage: build_background_worker
+  script:
+    - echo "${DOCKER_PASSWORD}" | docker login --username "${DOCKER_USERNAME}" --password-stdin
+    - docker info
+    - |
+      docker build \
+        --platform linux/amd64 \
+        -t "${DOCKER_ORG}/${BACKGROUND_WORKER_IMAGE_NAME}:latest" \
+        -f Dockerfile-CmsAPI .
+      docker push "${DOCKER_ORG}/${BACKGROUND_WORKER_IMAGE_NAME}:latest"
+  when: manual
+  rules:
+    - if: $CI_COMMIT_BRANCH == "develop" && $CI_PIPELINE_SOURCE == "push"
+
+# Job for building the 'payment_processor' module
+build_payment_processor:
+  stage: build_payment_processor
+  script:
+    - echo "${DOCKER_PASSWORD}" | docker login --username "${DOCKER_USERNAME}" --password-stdin
+    - docker info
+    - |
+      docker build \
+        --platform linux/amd64 \
+        -t "${DOCKER_ORG}/${PAYMENT_PROCESSOR_IMAGE_NAME}:latest" \
+        -f Dockerfile-PaymentProcessor .
+      docker push "${DOCKER_ORG}/${PAYMENT_PROCESSOR_IMAGE_NAME}:latest"
+  when: manual
+  rules:
+    - if: $CI_COMMIT_BRANCH == "develop" && $CI_PIPELINE_SOURCE == "push"
+
+# Job for deploying the 'client_api' module
+deploy_client_api:
+  stage: deploy_client_api
+  needs:
+    - job: build_client_api
+  timeout: 10m
+  retry: 2
+  script:
+    - mkdir -p ~/.ssh_deploy
+    - ssh-keyscan -H "${EC2_INSTANCE_DOMAIN}" >> ~/.ssh_deploy/known_hosts
+    - ssh -o UserKnownHostsFile=~/.ssh_deploy/known_hosts -i "${EC2_INSTANCE_PEM_FILE}" "${EC2_INSTANCE_USER}@${EC2_INSTANCE_DOMAIN}" "
+      set -e;
+      echo "${DOCKER_PASSWORD}" | docker login --username "${DOCKER_USERNAME}" --password-stdin;
+      echo 'Changing directory to /home/ubuntu/watch/client_api/...';
+      cd /home/ubuntu/watch/client_api/;
+      docker compose pull client-api 2>&1 | tail -n 10;
+      docker compose up -d;
+      "
+
+  rules:
+    - if: $CI_COMMIT_BRANCH == "develop" && $CI_PIPELINE_SOURCE == "push"
+
+# Job for deploying the 'cms_api' module
+deploy_cms_api:
+  stage: deploy_cms_api
+  needs:
+    - job: build_cms_api
+  timeout: 10m
+  retry: 2
+  script:
+    - mkdir -p ~/.ssh_deploy
+    - ssh-keyscan -H "${EC2_INSTANCE_DOMAIN}" >> ~/.ssh_deploy/known_hosts
+    - ssh -o UserKnownHostsFile=~/.ssh_deploy/known_hosts -i "${EC2_INSTANCE_PEM_FILE}" "${EC2_INSTANCE_USER}@${EC2_INSTANCE_DOMAIN}" "
+      set -e;
+      echo '${DOCKER_PASSWORD}' | docker login --username '${DOCKER_USERNAME}' --password-stdin;
+      echo 'Changing directory to /home/ubuntu/watch/cms_api/...';
+      cd /home/ubuntu/watch/cms_api/;
+      docker compose pull cms-api 2>&1 | tail -n 10;
+      docker compose up -d;
+      "
+  rules:
+    - if: $CI_COMMIT_BRANCH == "develop" && $CI_PIPELINE_SOURCE == "push"
+
+
+
+deploy_notification:
+  stage: deploy_notification
+  needs:
+    - job: build_notification
+  timeout: 10m
+  retry: 2
+  script:
+    - mkdir -p ~/.ssh_deploy
+    - ssh-keyscan -H "${EC2_INSTANCE_DOMAIN}" >> ~/.ssh_deploy/known_hosts
+    - ssh -o UserKnownHostsFile=~/.ssh_deploy/known_hosts -i "${EC2_INSTANCE_PEM_FILE}" "${EC2_INSTANCE_USER}@${EC2_INSTANCE_DOMAIN}" "
+      set -e;
+      echo '${DOCKER_PASSWORD}' | docker login --username '${DOCKER_USERNAME}' --password-stdin;
+      echo 'Changing directory to /home/ubuntu/watch/notification/...';
+      cd /home/ubuntu/watch/notification/;
+      docker compose pull notification 2>&1 | tail -n 10;
+      docker compose up -d;
+      "
+  rules:
+    - if: $CI_COMMIT_BRANCH == "develop" && $CI_PIPELINE_SOURCE == "push"
+
+# Job for deploying the 'background_worker' module
+deploy_background_worker:
+  stage: deploy_background_worker
+  needs:
+    - job: build_background_worker
+  script:
+    - mkdir -p ~/.ssh_deploy
+    - ssh-keyscan -H "${EC2_INSTANCE_DOMAIN}" >> ~/.ssh_deploy/known_hosts
+    - ssh -o UserKnownHostsFile=~/.ssh_deploy/known_hosts -i "${EC2_INSTANCE_PEM_FILE}" "${EC2_INSTANCE_USER}@${EC2_INSTANCE_DOMAIN}" "
+      set -e;
+      echo '${DOCKER_PASSWORD}' | docker login --username '${DOCKER_USERNAME}' --password-stdin;
+      echo 'Changing directory to /home/ubuntu/watch/background_worker/...';
+      cd /home/ubuntu/watch/background_worker/;
+      docker compose pull background-worker 2>&1 | tail -n 10;
+      docker compose up -d;
+      "
+  rules:
+    - if: $CI_COMMIT_BRANCH == "develop" && $CI_PIPELINE_SOURCE == "push"
+
+# Job for deploying the 'payment_processor' module
+deploy_payment_processor:
+  stage: deploy_payment_processor
+  needs:
+    - job: build_payment_processor
+  timeout: 10m
+  retry: 2
+  script:
+    - mkdir -p ~/.ssh_deploy
+    - ssh-keyscan -H "${EC2_INSTANCE_DOMAIN}" >> ~/.ssh_deploy/known_hosts
+    - ssh -o UserKnownHostsFile=~/.ssh_deploy/known_hosts -i "${EC2_INSTANCE_PEM_FILE}" "${EC2_INSTANCE_USER}@${EC2_INSTANCE_DOMAIN}" "
+      set -e;
+      echo '${DOCKER_PASSWORD}' | docker login --username '${DOCKER_USERNAME}' --password-stdin;
+      echo 'Changing directory to /home/ubuntu/watch/payment-processor/...';
+      cd /home/ubuntu/watch/payment-processor/;
+      docker compose pull payment-processor 2>&1 | tail -n 10;
+      docker compose up -d;
+      "
+  rules:
+    - if: $CI_COMMIT_BRANCH == "develop" && $CI_PIPELINE_SOURCE == "push"

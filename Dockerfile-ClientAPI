@@ -1,0 +1,47 @@
+# -------- STAGE 1: Builder --------
+FROM node:20-alpine AS builder
+
+# Cài thêm tool để build native module (C/C++, python,...)
+RUN apk add --no-cache make g++ python3
+
+WORKDIR /app
+RUN mkdir -p apps/client-api
+# Copy package files trước để cache hiệu quả
+COPY package.json package-lock.json ./
+
+# Cài đầy đủ (có cả dev + native dependencies)
+RUN npm ci
+
+# Copy toàn bộ source
+COPY obfuscate.js .
+COPY obfuscator.config.js .
+COPY nest-cli.json .
+COPY tsconfig.json .
+COPY tsconfig.build.json .
+COPY ./apps/client-api/  ./apps/client-api/
+COPY ./libs/ ./libs/
+
+# Build app (NestJS)
+RUN npm run build:client-api
+
+# -------- STAGE 2: Production --------
+FROM node:20-alpine
+
+WORKDIR /app
+
+# Copy toàn bộ node_modules đã build sẵn (gồm cả native module)
+COPY --from=builder /app/node_modules ./node_modules
+
+# Copy built source
+COPY --from=builder /app/dist ./dist
+
+# Optional: copy các file cần thiết (nếu có)
+COPY package.json .
+
+# Set env
+ENV NODE_ENV=production
+
+EXPOSE 3000
+
+# Start app
+CMD ["node", "dist/apps/client-api/apps/client-api/src/main.js"]

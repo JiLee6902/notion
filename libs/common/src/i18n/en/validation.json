@@ -1,0 +1,6 @@
+{
+  "INVALID_EMAIL": "Please provide a valid email address",
+  "INVALID_TEMPLATE": "Invalid email template",
+  "INVALID_LANGUAGE": "Invalid language code",
+  "INVALID_VARIABLES": "Variables must be an object"
+}

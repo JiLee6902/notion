@@ -1,0 +1,37 @@
+doctype html
+html(lang="en")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1.0")
+    title Verify OTP
+    style.
+      body {
+        font-family: Arial, sans-serif;
+        background: #f9f9f9;
+        margin: 0;
+        padding: 20px;
+      }
+      .container {
+        max-width: 600px;
+        margin: auto;
+        background: #fff;
+        padding: 20px;
+        border: 1px solid #ddd;
+        text-align: center;
+      }
+      .otp-box {
+        font-size: 24px;
+        letter-spacing: 8px;
+        font-weight: bold;
+        color: #333;
+        margin: 20px 0;
+      }
+  body
+    .container
+      h1 Email Verification
+      p Hello #{email},
+      p Please use the following verification code to continue:
+      .otp-box #{otpCode}
+      p This code will expire shortly for your security.
+      p(style="color:#999;font-size:12px;") © #{new Date().getFullYear()} hurumhorology
+

@@ -1,0 +1,120 @@
+doctype html
+html(lang="en")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1.0")
+    title Email Notification - #{title}
+    style.
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        margin: 0;
+        padding: 20px;
+        background-color: #f4f4f4;
+      }
+      .container {
+        max-width: 600px;
+        margin: 0 auto;
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      }
+      .header {
+        border-bottom: 2px solid #3498db;
+        padding-bottom: 15px;
+        margin-bottom: 20px;
+      }
+      .title {
+        color: #2c3e50;
+        margin: 0;
+        font-size: 24px;
+      }
+      .content {
+        margin: 20px 0;
+        color: #333;
+      }
+      .attachments {
+        margin: 20px 0;
+      }
+      .attachment-item {
+        display: flex;
+        align-items: center;
+        padding: 10px;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        margin: 5px 0;
+        background-color: #f9f9f9;
+      }
+      .attachment-icon {
+        margin-right: 10px;
+        font-size: 20px;
+      }
+      .attachment-info {
+        flex: 1;
+      }
+      .attachment-name {
+        font-weight: bold;
+        color: #2c3e50;
+      }
+      .attachment-details {
+        font-size: 12px;
+        color: #666;
+        margin-top: 2px;
+      }
+      .download-btn {
+        background-color: #3498db;
+        color: white;
+        padding: 5px 10px;
+        text-decoration: none;
+        border-radius: 3px;
+        font-size: 12px;
+      }
+      .download-btn:hover {
+        background-color: #2980b9;
+      }
+      .footer {
+        margin-top: 30px;
+        padding-top: 15px;
+        border-top: 1px solid #eee;
+        font-size: 12px;
+        color: #666;
+      }
+      .timestamp {
+        font-size: 11px;
+        color: #999;
+      }
+
+  body
+    .container
+      .header
+        h1.title= title
+        p.timestamp ID: #{id}
+
+      .content
+        if contentHtml
+          div!= contentHtml
+        else
+          p Email content is not available
+
+      if attachments && attachments.length > 0
+        .attachments
+          h3 Attachments (#{attachments.length})
+          each attachment in attachments
+            .attachment-item
+              .attachment-icon 📎
+              .attachment-info
+                .attachment-name= attachment.filename
+                .attachment-details
+                  | Type: #{attachment.mimeType} •
+                  | Size: #{attachment.size} bytes
+              if attachment.url
+                a.download-btn(href=attachment.url target="_blank") Download
+
+      .footer
+        p
+          strong Created:
+          span.timestamp= new Date(createdAt).toLocaleString('en-US')
+        p
+          strong Updated:
+          span.timestamp= new Date(updatedAt).toLocaleString('en-US')

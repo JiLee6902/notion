@@ -1,0 +1,4 @@
+#!/bin/sh
+
+echo "Running pre-commit hook: Formatting and linting code..."
+npx lint-staged
